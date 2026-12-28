@@ -77,6 +77,7 @@ object WidgetRenderer {
         val shortSide = min(w, h)
         val scale = (shortSide / (180f * density)).coerceIn(0.52f, 1.3f)
         val pad = (14f * density * scale).coerceIn(8f, shortSide * 0.1f)
+        val textWidth = (w - 2 * pad).toInt().coerceAtLeast(10)
         val tiny = shortSide < 130f * density
 
         val align = when (cfg.alignment) {
@@ -149,7 +150,7 @@ object WidgetRenderer {
                 val clockX = if (cfg.alignment == 2 && badge.isNotEmpty()) pad else w - pad
                 val clockAlign = if (cfg.alignment == 2 && badge.isNotEmpty())
                     Layout.Alignment.ALIGN_NORMAL else Layout.Alignment.ALIGN_OPPOSITE
-                val clockLayout = staticLayout(timeText, clockPaint, w - 2 * pad, clockAlign)
+                val clockLayout = staticLayout(timeText, clockPaint, textWidth, clockAlign)
                 val clockW = clockLayout.width.toFloat()
                 val cx = when (clockAlign) {
                     Layout.Alignment.ALIGN_OPPOSITE -> clockX - clockW
@@ -162,7 +163,7 @@ object WidgetRenderer {
                 canvas.restore()
 
                 if (cfg.showDate) {
-                    val dateLayout = staticLayout(dateText, datePaint, w - 2 * pad, clockAlign)
+                    val dateLayout = staticLayout(dateText, datePaint, textWidth, clockAlign)
                     val dx = when (clockAlign) {
                         Layout.Alignment.ALIGN_OPPOSITE -> clockX - dateLayout.width
                         Layout.Alignment.ALIGN_CENTER -> (w - dateLayout.width) / 2f
@@ -176,7 +177,7 @@ object WidgetRenderer {
             }
             topY += 46f * density * scale
         } else if (cfg.showClock) {
-            val clockLayout = staticLayout(timeText, clockPaint, w - 2 * pad, align)
+            val clockLayout = staticLayout(timeText, clockPaint, textWidth, align)
             canvas.save()
             canvas.translate(pad, topY)
             clockLayout.draw(canvas)
@@ -188,7 +189,7 @@ object WidgetRenderer {
         val availableBottom = (h - topY - pad).coerceAtLeast(12f)
         val titleMaxLines = if (tiny) 2 else 3
         val titleLayout = staticLayout(
-            cfg.title.ifBlank { "Mi Widget" }, titlePaint, w - 2 * pad, align, titleMaxLines
+            cfg.title.ifBlank { "Mi Widget" }, titlePaint, textWidth, align, titleMaxLines
         )
         val titleY = h - pad - titleLayout.height - (
             if (!tiny && cfg.subtitle.isNotBlank()) 20f * density * scale else 0f
@@ -201,7 +202,7 @@ object WidgetRenderer {
 
         if (!tiny && cfg.subtitle.isNotBlank()) {
             val subLayout = staticLayout(
-                cfg.subtitle, subtitlePaint, w - 2 * pad, align, 2
+                cfg.subtitle, subtitlePaint, textWidth, align, 2
             )
             val subY = (maxOf(topY, titleY) + titleLayout.height + 4f * density * scale)
                 .coerceAtMost(h - pad - subLayout.height)
@@ -251,7 +252,7 @@ object WidgetRenderer {
             @Suppress("DEPRECATION")
             StaticLayout(
                 text, paint, w, alignment, 1.05f, 0f, false,
-                android.text.TextUtils.TruncateAt.END, maxLines
+                android.text.TextUtils.TruncateAt.END, w, maxLines
             )
         }
     }
