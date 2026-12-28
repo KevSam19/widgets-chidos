@@ -91,7 +91,7 @@ class CustomWidgetProvider : AppWidgetProvider() {
                 PendingIntent.FLAG_UPDATE_CURRENT or PendingIntent.FLAG_IMMUTABLE
             )
 
-            val launch: PendingIntent? = when {
+            val launch: Intent? = when {
                 !config.clickPackage.isNullOrBlank() -> {
                     context.packageManager.getLaunchIntentForPackage(config.clickPackage)
                 }
@@ -108,11 +108,10 @@ class CustomWidgetProvider : AppWidgetProvider() {
             }
 
             return if (launch != null) {
-                val pi = PendingIntent.getActivity(
+                PendingIntent.getActivity(
                     context, id + 10000, launch,
                     PendingIntent.FLAG_UPDATE_CURRENT or PendingIntent.FLAG_IMMUTABLE
                 )
-                pi
             } else {
                 refresh
             }
