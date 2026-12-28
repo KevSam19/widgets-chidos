@@ -116,7 +116,8 @@ class WidgetConfigActivity : ComponentActivity() {
         finish()
     }
 
-    internal fun copyImage(uri: android.net.Uri): String? = try {
+    internal fun copyImage(uri: android.net.Uri): String? {
+        return try {
         val maxSide = 1600
         val bounds = BitmapFactory.Options().apply { inJustDecodeBounds = true }
         contentResolver.openInputStream(uri)?.use { BitmapFactory.decodeStream(it, null, bounds) }
@@ -132,9 +133,10 @@ class WidgetConfigActivity : ComponentActivity() {
         val out = File(WidgetStore.imageDir(this), name)
         FileOutputStream(out).use { bitmap.compress(Bitmap.CompressFormat.JPEG, 88, it) }
         bitmap.recycle()
-        name
-    } catch (_: Exception) {
-        null
+            name
+        } catch (_: Exception) {
+            null
+        }
     }
 }
 
