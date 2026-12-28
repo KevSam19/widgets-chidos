@@ -1,1 +1,44 @@
-IyBXaWRnZXRzIENoaWRvcwoKQXBwIGRlIEFuZHJvaWQgKEtvdGxpbiArIEpldHBhY2sgQ29tcG9zZSkgcGFyYSBjcmVhciAqKndpZGdldHMgcGVyc29uYWxpemFkb3MqKiBjb24gdHVzIHByb3BpYXMgZm90b3MsIGNvbG9yZXMsIHRleHRvLCByZWxvaiB5IGVzdGlsb3MuIENhZGEgd2lkZ2V0IHNlIGd1YXJkYSBkZSBmb3JtYSBpbmRlcGVuZGllbnRlIHkgc2UgcHVlZGUgcmVkaW1lbnNpb25hciB5IGVkaXRhciBjdWFuZG8gcXVpZXJhcy4KCiMjIFF1w6kgcHVlZGVzIGhhY2VyCgotICoqRm90byBkZSBmb25kbyoqIGRlc2RlIHR1IGdhbGVyw61hLCBjb24gcmVjb3J0ZSBhdXRvbcOhdGljbywgb3NjdXJlY2lkbyB5IGRlZ3JhZGFkbyBwYXJhIHF1ZSBlbCB0ZXh0byBzZSBsZWEgYmllbi4KLSAqKjcgZXN0aWxvcyBsaXN0b3MqKjogTmXDs24sIEN5YmVyLCBNaW5pbWFsLCBBdGFyZGVjZXIsIEZvdG8sIFJldHJvIHkgQm9zcXVlLgotICoqVGV4dG8qKjogdMOtdHVsbywgc3VidMOtdHVsbyBlIGluc2lnbmlhL2Vtb2ppLCBjb24gYWxpbmVhY2nDs24geSB0YW1hw7FvIGFqdXN0YWJsZXMuCi0gKipDb2xvcmVzKio6IHBhbGV0YSByw6FwaWRhIG8gY29sb3IgaGV4YWRlY2ltYWwgcGFyYSBmb25kbywgdGV4dG8sIGFjZW50byB5IGJvcmRlLgotICoqRm9ybWEqKjogZXNxdWluYXMgcmVkb25kZWFkYXMsIGdyb3NvciBkZSBib3JkZSB5IDMgZm9ybWF0b3MgZGUgdmlzdGEgcHJldmlhIChjdWFkcmFkbywgYW5jaG8sIGFsdG8pLgotICoqUmVsb2ogeSBmZWNoYSoqIG9wY2lvbmFsZXMuCi0gKipBY2Npw7NuIGFsIHRvY2FyKio6IGFicmlyIHVuYSBhcHAgaW5zdGFsYWRhLCBhYnJpciB1bmEgVVJMIG8gYWJyaXIgbGEgcHJvcGlhIGFwcC4KLSAqKlZpc3RhIHByZXZpYSBlbiB2aXZvKiogbWllbnRyYXMgZWRpdGFzLgotIFZhcmlvcyB3aWRnZXRzIGEgbGEgdmV6LCBjYWRhIHVubyBjb24gc3UgY29uZmlndXJhY2nDs24uCgojIyBDw7NtbyBpbnN0YWxhcgoKMS4gRW4gbGEgcGVzdGHDsWEgKipBY3Rpb25zKiogZGUgZXN0ZSByZXBvc2l0b3JpbywgYWJyZSBlbCBmbHVqbyAqKkJ1aWxkIEFQSyoqIG3DoXMgcmVjaWVudGUuCjIuIERlc2NhcmdhIGVsIGFydGVmYWN0byBgd2lkZ2V0cy1jaGlkb3MtYXBrYCB5IGV4dHJhZSBgYXBwLWRlYnVnLmFwa2AuCjMuIEluc3RhbGEgZWwgQVBLIGVuIHR1IEFuZHJvaWQgKGhhYmlsaXRhIMKrSW5zdGFsYXIgYXBwcyBkZXNjb25vY2lkYXPCuyBzaSB0ZSBsbyBwaWRlKS4KClRhbWJpw6luIHB1ZWRlcyBnZW5lcmFybG8gZW4gbG9jYWwgY29uIEFuZHJvaWQgU3R1ZGlvIG8gY29uOgoKYGBgYmFzaApncmFkbGUgYXNzZW1ibGVEZWJ1ZwpgYGAKCkVsIEFQSyBxdWVkYSBlbiBgYXBwL2J1aWxkL291dHB1dHMvYXBrL2RlYnVnL2FwcC1kZWJ1Zy5hcGtgLgoKIyMgQ8OzbW8gdXNhcgoKMS4gQWJyZSBsYSBhcHAgeSB0b2NhICoqQcOxYWRpciB3aWRnZXQqKiAobyBtYW50w6luIHB1bHNhZG8gZW4gbGEgcGFudGFsbGEgZGUgaW5pY2lvIOKGkiAqV2lkZ2V0cyog4oaSICpXaWRnZXRzIENoaWRvcyopLgoyLiBFbGlnZSBsYSBmb3RvLCBlbCBlc3RpbG8sIGxvcyBjb2xvcmVzIHkgZWwgdGV4dG87IHRvY2EgKipBcGxpY2FyIHdpZGdldCoqLgozLiBBcnJhc3RyYSBsb3MgYm9yZGVzIGRlbCB3aWRnZXQgZW4gZWwgaW5pY2lvIHBhcmEgY2FtYmlhciBzdSB0YW1hw7FvLgo0LiBQYXJhIGVkaXRhcmxvIGRlIG51ZXZvLCDDoWJyZWxvIGRlc2RlIGxhIGFwcCBvIGHDsWFkZSBvdHJvIHdpZGdldCB5IGFqdXN0YSBzdXMgYWp1c3Rlcy4KCiMjIENvbXBpbGFjacOzbiBhdXRvbcOhdGljYQoKYC5naXRodWIvd29ya2Zsb3dzL2J1aWxkLWFway55bWxgIGNvbXBpbGEgZWwgQVBLIGNvbiBKREsgMTcgKyBHcmFkbGUgOC43IGVuIGNhZGEgcHVzaCB5IGxvIHB1YmxpY2EgY29tbyBhcnRlZmFjdG8gKHkgY29tbyBhZGp1bnRvIGRlIHJlbGVhc2Ugc2kgaGFjZXMgdW4gdGFnIGB2KmApLgoKIyMgTGljZW5jaWEKCk1JVCDigJQgbGlicmUgcGFyYSB1c2FyLCBtb2RpZmljYXIgeSBjb21wYXJ0aXIuCg==
+# Widgets Chidos
+
+App de Android (Kotlin + Jetpack Compose) para crear **widgets personalizados** con tus propias fotos, colores, texto, reloj y estilos. Cada widget se guarda de forma independiente y se puede redimensionar y editar cuando quieras.
+
+## Qué puedes hacer
+
+- **Foto de fondo** desde tu galería, con recorte automático, oscurecido y degradado para que el texto se lea bien.
+- **7 estilos listos**: Neón, Cyber, Minimal, Atardecer, Foto, Retro y Bosque.
+- **Texto**: título, subtítulo e insignia/emoji, con alineación y tamaño ajustables.
+- **Colores**: paleta rápida o color hexadecimal para fondo, texto, acento y borde.
+- **Forma**: esquinas redondeadas, grosor de borde y 3 formatos de vista previa (cuadrado, ancho, alto).
+- **Reloj y fecha** opcionales.
+- **Acción al tocar**: abrir una app instalada, abrir una URL o abrir la propia app.
+- **Vista previa en vivo** mientras editas.
+- Varios widgets a la vez, cada uno con su configuración.
+
+## Cómo instalar
+
+1. En la pestaña **Actions** de este repositorio, abre el flujo **Build APK** más reciente.
+2. Descarga el artefacto `widgets-chidos-apk` y extrae `app-debug.apk`.
+3. Instala el APK en tu Android (habilita «Instalar apps desconocidas» si te lo pide).
+
+También puedes generarlo en local con Android Studio o con:
+
+```bash
+gradle assembleDebug
+```
+
+El APK queda en `app/build/outputs/apk/debug/app-debug.apk`.
+
+## Cómo usar
+
+1. Abre la app y toca **Añadir widget** (o mantén pulsado en la pantalla de inicio → *Widgets* → *Widgets Chidos*).
+2. Elige la foto, el estilo, los colores y el texto; toca **Aplicar widget**.
+3. Arrastra los bordes del widget en el inicio para cambiar su tamaño.
+4. Para editarlo de nuevo, ábrelo desde la app o añade otro widget y ajusta sus ajustes.
+
+## Compilación automática
+
+`.github/workflows/build-apk.yml` compila el APK con JDK 17 + Gradle 8.7 en cada push y lo publica como artefacto (y como adjunto de release si haces un tag `v*`).
+
+## Licencia
+
+MIT — libre para usar, modificar y compartir.

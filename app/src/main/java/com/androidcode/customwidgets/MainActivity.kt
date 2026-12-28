@@ -1,1 +1,217 @@
-cGFja2FnZSBjb20uYW5kcm9pZGNvZGUuY3VzdG9td2lkZ2V0cwoKaW1wb3J0IGFuZHJvaWQuYXBwLkFjdGl2aXR5CmltcG9ydCBhbmRyb2lkLmFwcHdpZGdldC5BcHBXaWRnZXRNYW5hZ2VyCmltcG9ydCBhbmRyb2lkLmNvbnRlbnQuSW50ZW50CmltcG9ydCBhbmRyb2lkLm9zLkJ1bmRsZQppbXBvcnQgYW5kcm9pZHguYWN0aXZpdHkuQ29tcG9uZW50QWN0aXZpdHkKaW1wb3J0IGFuZHJvaWR4LmFjdGl2aXR5LmNvbXBvc2Uuc2V0Q29udGVudAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLkltYWdlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LkFycmFuZ2VtZW50CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LkNvbHVtbgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5Sb3cKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuU3BhY2VyCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LmZpbGxNYXhTaXplCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LmZpbGxNYXhXaWR0aAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5oZWlnaHQKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQucGFkZGluZwppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5zaXplCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LndpZHRoCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF6eS5MYXp5Q29sdW1uCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF6eS5pdGVtcwppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLnNoYXBlLlJvdW5kZWRDb3JuZXJTaGFwZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbC5pY29ucy5JY29ucwppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbC5pY29ucy5yb3VuZGVkLkFkZAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbC5pY29ucy5yb3VuZGVkLkVkaXQKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwuaWNvbnMucm91bmRlZC5SZWZyZXNoCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5CdXR0b24KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLkNhcmQKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLkNhcmREZWZhdWx0cwppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuSWNvbgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuTWF0ZXJpYWxUaGVtZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuT3V0bGluZWRCdXR0b24KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLlRleHQKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLmRhcmtDb2xvclNjaGVtZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLkNvbXBvc2FibGUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5nZXRWYWx1ZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLm11dGFibGVTdGF0ZU9mCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUucmVtZW1iZXIKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5zZXRWYWx1ZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5BbGlnbm1lbnQKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuTW9kaWZpZXIKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuZHJhdy5jbGlwCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLmdyYXBoaWNzLkNvbG9yCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLmdyYXBoaWNzLmFzSW1hZ2VCaXRtYXAKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkucGxhdGZvcm0uTG9jYWxDb250ZXh0CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnRleHQuZm9udC5Gb250V2VpZ2h0CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnVuaXQuZHAKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkudW5pdC5zcAppbXBvcnQga290bGluLm1hdGgucm91bmRUb0ludAoKY2xhc3MgTWFpbkFjdGl2aXR5IDogQ29tcG9uZW50QWN0aXZpdHkoKSB7CgogICAgb3ZlcnJpZGUgZnVuIG9uQ3JlYXRlKHNhdmVkSW5zdGFuY2VTdGF0ZTogQnVuZGxlPykgewogICAgICAgIHN1cGVyLm9uQ3JlYXRlKHNhdmVkSW5zdGFuY2VTdGF0ZSkKICAgICAgICBzZXRDb250ZW50IHsKICAgICAgICAgICAgTWF0ZXJpYWxUaGVtZShjb2xvclNjaGVtZSA9IGRhcmtDb2xvclNjaGVtZSgpKSB7CiAgICAgICAgICAgICAgICBIb21lU2NyZWVuKAogICAgICAgICAgICAgICAgICAgIG9uQWRkID0geyBDdXN0b21XaWRnZXRQcm92aWRlci5waW5XaWRnZXQodGhpcykgfSwKICAgICAgICAgICAgICAgICAgICBvblJlZnJlc2ggPSB7IEN1c3RvbVdpZGdldFByb3ZpZGVyLnJlZnJlc2hBbGwodGhpcykgfQogICAgICAgICAgICAgICAgKQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQp9CgpAQ29tcG9zYWJsZQpwcml2YXRlIGZ1biBIb21lU2NyZWVuKG9uQWRkOiAoKSAtPiBVbml0LCBvblJlZnJlc2g6ICgpIC0+IFVuaXQpIHsKICAgIHZhbCBjb250ZXh0ID0gTG9jYWxDb250ZXh0LmN1cnJlbnQKICAgIHZhbCBtYW5hZ2VyID0gQXBwV2lkZ2V0TWFuYWdlci5nZXRJbnN0YW5jZShjb250ZXh0KQogICAgdmFsIGFjdGl2ZUlkcyA9IG1hbmFnZXIuZ2V0QXBwV2lkZ2V0SWRzKAogICAgICAgIGFuZHJvaWQuY29udGVudC5Db21wb25lbnROYW1lKGNvbnRleHQsIEN1c3RvbVdpZGdldFByb3ZpZGVyOjpjbGFzcy5qYXZhKQogICAgKS50b0xpc3QoKQoKICAgIHZhciByZXZpc2lvbiBieSByZW1lbWJlciB7IG11dGFibGVTdGF0ZU9mKDApIH0KICAgIEBTdXBwcmVzcygiVU5VU0VEX1ZBUklBQkxFIikgdmFsIHJldiA9IHJldmlzaW9uCgogICAgdmFsIGRlbnNpdHkgPSBjb250ZXh0LnJlc291cmNlcy5kaXNwbGF5TWV0cmljcy5kZW5zaXR5CiAgICB2YWwgaXRlbXMgPSBhY3RpdmVJZHMubWFwIHsgaWQgLT4KICAgICAgICB2YWwgb3B0aW9ucyA9IG1hbmFnZXIuZ2V0QXBwV2lkZ2V0T3B0aW9ucyhpZCkKICAgICAgICB2YWwgbWluVyA9IG9wdGlvbnMuZ2V0SW50KEFwcFdpZGdldE1hbmFnZXIuT1BUSU9OX0FQUFdJREdFVF9NSU5fV0lEVEgsIDE0MCkKICAgICAgICB2YWwgbWluSCA9IG9wdGlvbnMuZ2V0SW50KEFwcFdpZGdldE1hbmFnZXIuT1BUSU9OX0FQUFdJREdFVF9NSU5fSEVJR0hULCAxNDApCiAgICAgICAgdmFsIG1heFcgPSBvcHRpb25zLmdldEludChBcHBXaWRnZXRNYW5hZ2VyLk9QVElPTl9BUFBXSURHRVRfTUFYX1dJRFRILCBtaW5XKQogICAgICAgIHZhbCBtYXhIID0gb3B0aW9ucy5nZXRJbnQoQXBwV2lkZ2V0TWFuYWdlci5PUFRJT05fQVBQV0lER0VUX01BWF9IRUlHSFQsIG1pbkgpCiAgICAgICAgdmFsIGNmZyA9IFdpZGdldFN0b3JlLmxvYWQoY29udGV4dCwgaWQpID86IFdpZGdldENvbmZpZygpCiAgICAgICAgdmFsIHcgPSAoKG1pblcgKyBtYXhXKSAvIDJmICogZGVuc2l0eSkucm91bmRUb0ludCgpLmNvZXJjZUluKDEyMCwgNzAwKQogICAgICAgIHZhbCBoID0gKChtaW5IICsgbWF4SCkgLyAyZiAqIGRlbnNpdHkpLnJvdW5kVG9JbnQoKS5jb2VyY2VJbigxMjAsIDcwMCkKICAgICAgICB2YWwgcHJldmlldyA9IFdpZGdldFJlbmRlcmVyLnJlbmRlcihjb250ZXh0LCBjZmcsIHcsIGgpCiAgICAgICAgVHJpcGxlKGlkLCBjZmcsIHByZXZpZXcpCiAgICB9CgogICAgTGF6eUNvbHVtbigKICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyCiAgICAgICAgICAgIC5maWxsTWF4U2l6ZSgpCiAgICAgICAgICAgIC5wYWRkaW5nKGhvcml6b250YWwgPSAxNi5kcCksCiAgICAgICAgdmVydGljYWxBcnJhbmdlbWVudCA9IEFycmFuZ2VtZW50LnNwYWNlZEJ5KDE0LmRwKQogICAgKSB7CiAgICAgICAgaXRlbSB7CiAgICAgICAgICAgIFNwYWNlcihNb2RpZmllci5oZWlnaHQoMjAuZHApKQogICAgICAgICAgICBUZXh0KAogICAgICAgICAgICAgICAgIldpZGdldHMgQ2hpZG9zIiwKICAgICAgICAgICAgICAgIGZvbnRTaXplID0gMzAuc3AsCiAgICAgICAgICAgICAgICBmb250V2VpZ2h0ID0gRm9udFdlaWdodC5FeHRyYUJvbGQsCiAgICAgICAgICAgICAgICBjb2xvciA9IENvbG9yKDB4RkZFOUU2RkYpCiAgICAgICAgICAgICkKICAgICAgICAgICAgVGV4dCgKICAgICAgICAgICAgICAgICJDcmVhIHdpZGdldHMgY29uIHR1cyBmb3RvcywgY29sb3JlcywgdGV4dG8geSByZWxvaiIsCiAgICAgICAgICAgICAgICBmb250U2l6ZSA9IDE0LnNwLAogICAgICAgICAgICAgICAgY29sb3IgPSBDb2xvcigweEZGQTZBMkM0KQogICAgICAgICAgICApCiAgICAgICAgICAgIFNwYWNlcihNb2RpZmllci5oZWlnaHQoMTYuZHApKQogICAgICAgICAgICBSb3coaG9yaXpvbnRhbEFycmFuZ2VtZW50ID0gQXJyYW5nZW1lbnQuc3BhY2VkQnkoMTAuZHApKSB7CiAgICAgICAgICAgICAgICBCdXR0b24oCiAgICAgICAgICAgICAgICAgICAgb25DbGljayA9IG9uQWRkLAogICAgICAgICAgICAgICAgICAgIG1vZGlmaWVyID0gTW9kaWZpZXIud2VpZ2h0KDFmKS5oZWlnaHQoNTAuZHApLAogICAgICAgICAgICAgICAgICAgIHNoYXBlID0gUm91bmRlZENvcm5lclNoYXBlKDE0LmRwKQogICAgICAgICAgICAgICAgKSB7CiAgICAgICAgICAgICAgICAgICAgSWNvbihJY29ucy5Sb3VuZGVkLkFkZCwgY29udGVudERlc2NyaXB0aW9uID0gbnVsbCkKICAgICAgICAgICAgICAgICAgICBTcGFjZXIoTW9kaWZpZXIud2lkdGgoNi5kcCkpCiAgICAgICAgICAgICAgICAgICAgVGV4dCgiQcOxYWRpciB3aWRnZXQiLCBmb250V2VpZ2h0ID0gRm9udFdlaWdodC5Cb2xkKQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgT3V0bGluZWRCdXR0b24oCiAgICAgICAgICAgICAgICAgICAgb25DbGljayA9IHsgb25SZWZyZXNoKCk7IHJldmlzaW9uKysgfSwKICAgICAgICAgICAgICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyLmhlaWdodCg1MC5kcCksCiAgICAgICAgICAgICAgICAgICAgc2hhcGUgPSBSb3VuZGVkQ29ybmVyU2hhcGUoMTQuZHApCiAgICAgICAgICAgICAgICApIHsKICAgICAgICAgICAgICAgICAgICBJY29uKEljb25zLlJvdW5kZWQuUmVmcmVzaCwgY29udGVudERlc2NyaXB0aW9uID0gbnVsbCkKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgIH0KCiAgICAgICAgaXRlbSB7CiAgICAgICAgICAgIENhcmQoCiAgICAgICAgICAgICAgICBzaGFwZSA9IFJvdW5kZWRDb3JuZXJTaGFwZSgxNi5kcCksCiAgICAgICAgICAgICAgICBjb2xvcnMgPSBDYXJkRGVmYXVsdHMuY2FyZENvbG9ycyhjb250YWluZXJDb2xvciA9IENvbG9yKDB4RkYxQzFCMkIpKQogICAgICAgICAgICApIHsKICAgICAgICAgICAgICAgIENvbHVtbihNb2RpZmllci5wYWRkaW5nKDE2LmRwKSkgewogICAgICAgICAgICAgICAgICAgIFRleHQoIkPDs21vIHVzYXIiLCBmb250V2VpZ2h0ID0gRm9udFdlaWdodC5Cb2xkLCBmb250U2l6ZSA9IDE2LnNwKQogICAgICAgICAgICAgICAgICAgIFNwYWNlcihNb2RpZmllci5oZWlnaHQoNi5kcCkpCiAgICAgICAgICAgICAgICAgICAgVGV4dCgKICAgICAgICAgICAgICAgICAgICAgICAgIuKAoiBUb2NhIMKrQcOxYWRpciB3aWRnZXTCuyBwYXJhIGNvbG9jYXIgdW5vIGVuIHR1IHBhbnRhbGxhIGRlIGluaWNpby5cbiIgKwogICAgICAgICAgICAgICAgICAgICAgICAi4oCiIE8gbWFudMOpbiBwdWxzYWRvIGVuIGVsIGluaWNpbyDihpIgV2lkZ2V0cyDihpIgV2lkZ2V0cyBDaGlkb3MuXG4iICsKICAgICAgICAgICAgICAgICAgICAgICAgIuKAoiBFbGlnZSBmb3RvLCBlc3RpbG8sIGNvbG9yZXMgeSB0YW1hw7FvOyBndWFyZGEgeSBsaXN0by5cbiIgKwogICAgICAgICAgICAgICAgICAgICAgICAi4oCiIFB1ZWRlcyByZWRpbWVuc2lvbmFyIGVsIHdpZGdldCB5IGVkaXRhcmxvIHRvY2FuZG8gwqtFZGl0YXLCuy4iLAogICAgICAgICAgICAgICAgICAgICAgICBmb250U2l6ZSA9IDEzLnNwLAogICAgICAgICAgICAgICAgICAgICAgICBsaW5lSGVpZ2h0ID0gMTkuc3AsCiAgICAgICAgICAgICAgICAgICAgICAgIGNvbG9yID0gQ29sb3IoMHhGRkM0QzFEQSkKICAgICAgICAgICAgICAgICAgICApCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICB9CgogICAgICAgIGl0ZW0gewogICAgICAgICAgICBUZXh0KAogICAgICAgICAgICAgICAgIlR1cyB3aWRnZXRzICgke2l0ZW1zLnNpemV9KSIsCiAgICAgICAgICAgICAgICBmb250V2VpZ2h0ID0gRm9udFdlaWdodC5Cb2xkLAogICAgICAgICAgICAgICAgZm9udFNpemUgPSAxNy5zcCwKICAgICAgICAgICAgICAgIGNvbG9yID0gQ29sb3IoMHhGRkU5RTZGRikKICAgICAgICAgICAgKQogICAgICAgIH0KCiAgICAgICAgaWYgKGl0ZW1zLmlzRW1wdHkoKSkgewogICAgICAgICAgICBpdGVtIHsKICAgICAgICAgICAgICAgIFRleHQoCiAgICAgICAgICAgICAgICAgICAgIkHDum4gbm8gdGllbmVzIHdpZGdldHMuIMKhQcOxYWRlIGVsIHByaW1lcm8geSBoYXpsbyB0dXlvISIsCiAgICAgICAgICAgICAgICAgICAgZm9udFNpemUgPSAxMy5zcCwKICAgICAgICAgICAgICAgICAgICBjb2xvciA9IENvbG9yKDB4RkZBNkEyQzQpCiAgICAgICAgICAgICAgICApCiAgICAgICAgICAgIH0KICAgICAgICB9CgogICAgICAgIGl0ZW1zKGl0ZW1zLCBrZXkgPSB7IGl0LmZpcnN0IH0pIHsgKGlkLCBjZmcsIHByZXZpZXcpIC0+CiAgICAgICAgICAgIENhcmQoCiAgICAgICAgICAgICAgICBzaGFwZSA9IFJvdW5kZWRDb3JuZXJTaGFwZSgxNi5kcCksCiAgICAgICAgICAgICAgICBjb2xvcnMgPSBDYXJkRGVmYXVsdHMuY2FyZENvbG9ycyhjb250YWluZXJDb2xvciA9IENvbG9yKDB4RkYxQzFCMkIpKQogICAgICAgICAgICApIHsKICAgICAgICAgICAgICAgIFJvdygKICAgICAgICAgICAgICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyLmZpbGxNYXhXaWR0aCgpLnBhZGRpbmcoMTIuZHApLAogICAgICAgICAgICAgICAgICAgIHZlcnRpY2FsQWxpZ25tZW50ID0gQWxpZ25tZW50LkNlbnRlclZlcnRpY2FsbHkKICAgICAgICAgICAgICAgICkgewogICAgICAgICAgICAgICAgICAgIEltYWdlKAogICAgICAgICAgICAgICAgICAgICAgICBiaXRtYXAgPSBwcmV2aWV3LmFzSW1hZ2VCaXRtYXAoKSwKICAgICAgICAgICAgICAgICAgICAgICAgY29udGVudERlc2NyaXB0aW9uID0gY2ZnLnRpdGxlLAogICAgICAgICAgICAgICAgICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAuc2l6ZSg4NC5kcCkKICAgICAgICAgICAgICAgICAgICAgICAgICAgIC5jbGlwKFJvdW5kZWRDb3JuZXJTaGFwZSgxMi5kcCkpCiAgICAgICAgICAgICAgICAgICAgKQogICAgICAgICAgICAgICAgICAgIFNwYWNlcihNb2RpZmllci53aWR0aCgxMi5kcCkpCiAgICAgICAgICAgICAgICAgICAgQ29sdW1uKE1vZGlmaWVyLndlaWdodCgxZikpIHsKICAgICAgICAgICAgICAgICAgICAgICAgVGV4dChjZmcudGl0bGUuaWZCbGFuayB7ICJNaSBXaWRnZXQiIH0sIGZvbnRXZWlnaHQgPSBGb250V2VpZ2h0LkJvbGQsIGZvbnRTaXplID0gMTUuc3ApCiAgICAgICAgICAgICAgICAgICAgICAgIFRleHQoCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAiRXN0aWxvOiAke2NmZy5wcmVzZXROYW1lfSDCtyAjJGlkIiwKICAgICAgICAgICAgICAgICAgICAgICAgICAgIGZvbnRTaXplID0gMTIuc3AsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBjb2xvciA9IENvbG9yKDB4RkZBNkEyQzQpCiAgICAgICAgICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgICAgICAgICAgICAgU3BhY2VyKE1vZGlmaWVyLmhlaWdodCg4LmRwKSkKICAgICAgICAgICAgICAgICAgICAgICAgT3V0bGluZWRCdXR0b24oCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBvbkNsaWNrID0gewogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGNvbnRleHQuc3RhcnRBY3Rpdml0eSgKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgSW50ZW50KGNvbnRleHQsIFdpZGdldENvbmZpZ0FjdGl2aXR5OjpjbGFzcy5qYXZhKS5hcHBseSB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBwdXRFeHRyYShBcHBXaWRnZXRNYW5hZ2VyLkVYVFJBX0FQUFdJREdFVF9JRCwgaWQpCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICApCiAgICAgICAgICAgICAgICAgICAgICAgICAgICB9LAogICAgICAgICAgICAgICAgICAgICAgICAgICAgc2hhcGUgPSBSb3VuZGVkQ29ybmVyU2hhcGUoMTAuZHApCiAgICAgICAgICAgICAgICAgICAgICAgICkgewogICAgICAgICAgICAgICAgICAgICAgICAgICAgSWNvbihJY29ucy5Sb3VuZGVkLkVkaXQsIGNvbnRlbnREZXNjcmlwdGlvbiA9IG51bGwsIG1vZGlmaWVyID0gTW9kaWZpZXIuc2l6ZSgxNi5kcCkpCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBTcGFjZXIoTW9kaWZpZXIud2lkdGgoNC5kcCkpCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBUZXh0KCJFZGl0YXIiLCBmb250U2l6ZSA9IDEyLnNwKQogICAgICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgfQoKICAgICAgICBpdGVtIHsgU3BhY2VyKE1vZGlmaWVyLmhlaWdodCgyOC5kcCkpIH0KICAgIH0KfQo=
+package com.androidcode.customwidgets
+
+import android.app.Activity
+import android.appwidget.AppWidgetManager
+import android.content.Intent
+import android.os.Bundle
+import androidx.activity.ComponentActivity
+import androidx.activity.compose.setContent
+import androidx.compose.foundation.Image
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.layout.width
+import androidx.compose.foundation.lazy.LazyColumn
+import androidx.compose.foundation.lazy.items
+import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.rounded.Add
+import androidx.compose.material.icons.rounded.Edit
+import androidx.compose.material.icons.rounded.Refresh
+import androidx.compose.material3.Button
+import androidx.compose.material3.Card
+import androidx.compose.material3.CardDefaults
+import androidx.compose.material3.Icon
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.OutlinedButton
+import androidx.compose.material3.Text
+import androidx.compose.material3.darkColorScheme
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clip
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.asImageBitmap
+import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
+import kotlin.math.roundToInt
+
+class MainActivity : ComponentActivity() {
+
+    override fun onCreate(savedInstanceState: Bundle?) {
+        super.onCreate(savedInstanceState)
+        setContent {
+            MaterialTheme(colorScheme = darkColorScheme()) {
+                HomeScreen(
+                    onAdd = { CustomWidgetProvider.pinWidget(this) },
+                    onRefresh = { CustomWidgetProvider.refreshAll(this) }
+                )
+            }
+        }
+    }
+}
+
+@Composable
+private fun HomeScreen(onAdd: () -> Unit, onRefresh: () -> Unit) {
+    val context = LocalContext.current
+    val manager = AppWidgetManager.getInstance(context)
+    val activeIds = manager.getAppWidgetIds(
+        android.content.ComponentName(context, CustomWidgetProvider::class.java)
+    ).toList()
+
+    var revision by remember { mutableStateOf(0) }
+    @Suppress("UNUSED_VARIABLE") val rev = revision
+
+    val density = context.resources.displayMetrics.density
+    val items = activeIds.map { id ->
+        val options = manager.getAppWidgetOptions(id)
+        val minW = options.getInt(AppWidgetManager.OPTION_APPWIDGET_MIN_WIDTH, 140)
+        val minH = options.getInt(AppWidgetManager.OPTION_APPWIDGET_MIN_HEIGHT, 140)
+        val maxW = options.getInt(AppWidgetManager.OPTION_APPWIDGET_MAX_WIDTH, minW)
+        val maxH = options.getInt(AppWidgetManager.OPTION_APPWIDGET_MAX_HEIGHT, minH)
+        val cfg = WidgetStore.load(context, id) ?: WidgetConfig()
+        val w = ((minW + maxW) / 2f * density).roundToInt().coerceIn(120, 700)
+        val h = ((minH + maxH) / 2f * density).roundToInt().coerceIn(120, 700)
+        val preview = WidgetRenderer.render(context, cfg, w, h)
+        Triple(id, cfg, preview)
+    }
+
+    LazyColumn(
+        modifier = Modifier
+            .fillMaxSize()
+            .padding(horizontal = 16.dp),
+        verticalArrangement = Arrangement.spacedBy(14.dp)
+    ) {
+        item {
+            Spacer(Modifier.height(20.dp))
+            Text(
+                "Widgets Chidos",
+                fontSize = 30.sp,
+                fontWeight = FontWeight.ExtraBold,
+                color = Color(0xFFE9E6FF)
+            )
+            Text(
+                "Crea widgets con tus fotos, colores, texto y reloj",
+                fontSize = 14.sp,
+                color = Color(0xFFA6A2C4)
+            )
+            Spacer(Modifier.height(16.dp))
+            Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
+                Button(
+                    onClick = onAdd,
+                    modifier = Modifier.weight(1f).height(50.dp),
+                    shape = RoundedCornerShape(14.dp)
+                ) {
+                    Icon(Icons.Rounded.Add, contentDescription = null)
+                    Spacer(Modifier.width(6.dp))
+                    Text("Añadir widget", fontWeight = FontWeight.Bold)
+                }
+                OutlinedButton(
+                    onClick = { onRefresh(); revision++ },
+                    modifier = Modifier.height(50.dp),
+                    shape = RoundedCornerShape(14.dp)
+                ) {
+                    Icon(Icons.Rounded.Refresh, contentDescription = null)
+                }
+            }
+        }
+
+        item {
+            Card(
+                shape = RoundedCornerShape(16.dp),
+                colors = CardDefaults.cardColors(containerColor = Color(0xFF1C1B2B))
+            ) {
+                Column(Modifier.padding(16.dp)) {
+                    Text("Cómo usar", fontWeight = FontWeight.Bold, fontSize = 16.sp)
+                    Spacer(Modifier.height(6.dp))
+                    Text(
+                        "• Toca «Añadir widget» para colocar uno en tu pantalla de inicio.\n" +
+                        "• O mantén pulsado en el inicio → Widgets → Widgets Chidos.\n" +
+                        "• Elige foto, estilo, colores y tamaño; guarda y listo.\n" +
+                        "• Puedes redimensionar el widget y editarlo tocando «Editar».",
+                        fontSize = 13.sp,
+                        lineHeight = 19.sp,
+                        color = Color(0xFFC4C1DA)
+                    )
+                }
+            }
+        }
+
+        item {
+            Text(
+                "Tus widgets (${items.size})",
+                fontWeight = FontWeight.Bold,
+                fontSize = 17.sp,
+                color = Color(0xFFE9E6FF)
+            )
+        }
+
+        if (items.isEmpty()) {
+            item {
+                Text(
+                    "Aún no tienes widgets. ¡Añade el primero y hazlo tuyo!",
+                    fontSize = 13.sp,
+                    color = Color(0xFFA6A2C4)
+                )
+            }
+        }
+
+        items(items, key = { it.first }) { (id, cfg, preview) ->
+            Card(
+                shape = RoundedCornerShape(16.dp),
+                colors = CardDefaults.cardColors(containerColor = Color(0xFF1C1B2B))
+            ) {
+                Row(
+                    modifier = Modifier.fillMaxWidth().padding(12.dp),
+                    verticalAlignment = Alignment.CenterVertically
+                ) {
+                    Image(
+                        bitmap = preview.asImageBitmap(),
+                        contentDescription = cfg.title,
+                        modifier = Modifier
+                            .size(84.dp)
+                            .clip(RoundedCornerShape(12.dp))
+                    )
+                    Spacer(Modifier.width(12.dp))
+                    Column(Modifier.weight(1f)) {
+                        Text(cfg.title.ifBlank { "Mi Widget" }, fontWeight = FontWeight.Bold, fontSize = 15.sp)
+                        Text(
+                            "Estilo: ${cfg.presetName} · #$id",
+                            fontSize = 12.sp,
+                            color = Color(0xFFA6A2C4)
+                        )
+                        Spacer(Modifier.height(8.dp))
+                        OutlinedButton(
+                            onClick = {
+                                context.startActivity(
+                                    Intent(context, WidgetConfigActivity::class.java).apply {
+                                        putExtra(AppWidgetManager.EXTRA_APPWIDGET_ID, id)
+                                    }
+                                )
+                            },
+                            shape = RoundedCornerShape(10.dp)
+                        ) {
+                            Icon(Icons.Rounded.Edit, contentDescription = null, modifier = Modifier.size(16.dp))
+                            Spacer(Modifier.width(4.dp))
+                            Text("Editar", fontSize = 12.sp)
+                        }
+                    }
+                }
+            }
+        }
+
+        item { Spacer(Modifier.height(28.dp)) }
+    }
+}

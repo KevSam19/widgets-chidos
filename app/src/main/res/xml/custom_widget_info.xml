@@ -1,1 +1,16 @@
-PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4KPGFwcHdpZGdldC1wcm92aWRlciB4bWxuczphbmRyb2lkPSJodHRwOi8vc2NoZW1hcy5hbmRyb2lkLmNvbS9hcGsvcmVzL2FuZHJvaWQiCiAgICBhbmRyb2lkOm1pbldpZHRoPSIxMTBkcCIKICAgIGFuZHJvaWQ6bWluSGVpZ2h0PSIxMTBkcCIKICAgIGFuZHJvaWQ6dGFyZ2V0Q2VsbFdpZHRoPSIyIgogICAgYW5kcm9pZDp0YXJnZXRDZWxsSGVpZ2h0PSIyIgogICAgYW5kcm9pZDptaW5SZXNpemVXaWR0aD0iMTEwZHAiCiAgICBhbmRyb2lkOm1pblJlc2l6ZUhlaWdodD0iMTEwZHAiCiAgICBhbmRyb2lkOm1heFJlc2l6ZVdpZHRoPSI0MjBkcCIKICAgIGFuZHJvaWQ6bWF4UmVzaXplSGVpZ2h0PSI0MjBkcCIKICAgIGFuZHJvaWQ6dXBkYXRlUGVyaW9kTWlsbGlzPSIxODAwMDAwIgogICAgYW5kcm9pZDppbml0aWFsTGF5b3V0PSJAbGF5b3V0L3dpZGdldF9sYXlvdXQiCiAgICBhbmRyb2lkOmNvbmZpZ3VyZT0iY29tLmFuZHJvaWRjb2RlLmN1c3RvbXdpZGdldHMuV2lkZ2V0Q29uZmlnQWN0aXZpdHkiCiAgICBhbmRyb2lkOnJlc2l6ZU1vZGU9Imhvcml6b250YWx8dmVydGljYWwiCiAgICBhbmRyb2lkOndpZGdldENhdGVnb3J5PSJob21lX3NjcmVlbiIKICAgIGFuZHJvaWQ6ZGVzY3JpcHRpb249IkBzdHJpbmcvd2lkZ2V0X2Rlc2NyaXB0aW9uIiAvPgo=
+<?xml version="1.0" encoding="utf-8"?>
+<appwidget-provider xmlns:android="http://schemas.android.com/apk/res/android"
+    android:minWidth="110dp"
+    android:minHeight="110dp"
+    android:targetCellWidth="2"
+    android:targetCellHeight="2"
+    android:minResizeWidth="110dp"
+    android:minResizeHeight="110dp"
+    android:maxResizeWidth="420dp"
+    android:maxResizeHeight="420dp"
+    android:updatePeriodMillis="1800000"
+    android:initialLayout="@layout/widget_layout"
+    android:configure="com.androidcode.customwidgets.WidgetConfigActivity"
+    android:resizeMode="horizontal|vertical"
+    android:widgetCategory="home_screen"
+    android:description="@string/widget_description" />

@@ -1,1 +1,112 @@
-cGFja2FnZSBjb20uYW5kcm9pZGNvZGUuY3VzdG9td2lkZ2V0cwoKaW1wb3J0IGFuZHJvaWQuZ3JhcGhpY3MuQ29sb3IKCmRhdGEgY2xhc3MgUHJlc2V0KHZhbCBuYW1lOiBTdHJpbmcsIHZhbCBjb25maWc6IFdpZGdldENvbmZpZykKCm9iamVjdCBQcmVzZXRzIHsKICAgIHZhbCBhbGwgPSBsaXN0T2YoCiAgICAgICAgUHJlc2V0KAogICAgICAgICAgICAiTmXDs24iLAogICAgICAgICAgICBXaWRnZXRDb25maWcoCiAgICAgICAgICAgICAgICB0aXRsZSA9ICJNaSBXaWRnZXQiLAogICAgICAgICAgICAgICAgc3VidGl0bGUgPSAiVG9jYSBwYXJhIHBlcnNvbmFsaXphciIsCiAgICAgICAgICAgICAgICBiYWRnZSA9ICLinKYiLAogICAgICAgICAgICAgICAgYmdDb2xvciA9IENvbG9yLnBhcnNlQ29sb3IoIiMxQjFFMzYiKSwKICAgICAgICAgICAgICAgIGFjY2VudENvbG9yID0gQ29sb3IucGFyc2VDb2xvcigiIzdDNUNGRiIpLAogICAgICAgICAgICAgICAgcHJlc2V0TmFtZSA9ICJOZcOzbiIKICAgICAgICAgICAgKQogICAgICAgICksCiAgICAgICAgUHJlc2V0KAogICAgICAgICAgICAiQ3liZXIiLAogICAgICAgICAgICBXaWRnZXRDb25maWcoCiAgICAgICAgICAgICAgICB0aXRsZSA9ICJDWUJFUiBNT0RFIiwKICAgICAgICAgICAgICAgIHN1YnRpdGxlID0gIlNpc3RlbWEgYWN0aXZvIiwKICAgICAgICAgICAgICAgIGJhZGdlID0gIuKaoSIsCiAgICAgICAgICAgICAgICBiZ0NvbG9yID0gQ29sb3IucGFyc2VDb2xvcigiIzEyMDYyMiIpLAogICAgICAgICAgICAgICAgdGV4dENvbG9yID0gQ29sb3IucGFyc2VDb2xvcigiIzAwRjBGRiIpLAogICAgICAgICAgICAgICAgYWNjZW50Q29sb3IgPSBDb2xvci5wYXJzZUNvbG9yKCIjRkYyRTk3IiksCiAgICAgICAgICAgICAgICBib3JkZXJDb2xvciA9IENvbG9yLnBhcnNlQ29sb3IoIiMwMEYwRkYiKSwKICAgICAgICAgICAgICAgIGJvcmRlcldpZHRoRHAgPSAyZiwKICAgICAgICAgICAgICAgIGNvcm5lclJhZGl1c0RwID0gMTRmLAogICAgICAgICAgICAgICAgcHJlc2V0TmFtZSA9ICJDeWJlciIKICAgICAgICAgICAgKQogICAgICAgICksCiAgICAgICAgUHJlc2V0KAogICAgICAgICAgICAiTWluaW1hbCIsCiAgICAgICAgICAgIFdpZGdldENvbmZpZygKICAgICAgICAgICAgICAgIHRpdGxlID0gIkhvbGEiLAogICAgICAgICAgICAgICAgc3VidGl0bGUgPSAiTWVub3MgZXMgbcOhcyIsCiAgICAgICAgICAgICAgICBiYWRnZSA9ICIiLAogICAgICAgICAgICAgICAgYmdDb2xvciA9IENvbG9yLnBhcnNlQ29sb3IoIiNGNEYxRUEiKSwKICAgICAgICAgICAgICAgIHRleHRDb2xvciA9IENvbG9yLnBhcnNlQ29sb3IoIiMxQTFBMUEiKSwKICAgICAgICAgICAgICAgIGFjY2VudENvbG9yID0gQ29sb3IucGFyc2VDb2xvcigiIzFBMUExQSIpLAogICAgICAgICAgICAgICAgZ3JhZGllbnRPdmVybGF5ID0gZmFsc2UsCiAgICAgICAgICAgICAgICBjb3JuZXJSYWRpdXNEcCA9IDI4ZiwKICAgICAgICAgICAgICAgIGltYWdlRGltID0gMGYsCiAgICAgICAgICAgICAgICBwcmVzZXROYW1lID0gIk1pbmltYWwiCiAgICAgICAgICAgICkKICAgICAgICApLAogICAgICAgIFByZXNldCgKICAgICAgICAgICAgIkF0YXJkZWNlciIsCiAgICAgICAgICAgIFdpZGdldENvbmZpZygKICAgICAgICAgICAgICAgIHRpdGxlID0gIkJ1ZW5hcyB2aWJyYXMiLAogICAgICAgICAgICAgICAgc3VidGl0bGUgPSAiRGlzZnJ1dGEgZWwgZMOtYSIsCiAgICAgICAgICAgICAgICBiYWRnZSA9ICLimIAiLAogICAgICAgICAgICAgICAgYmdDb2xvciA9IENvbG9yLnBhcnNlQ29sb3IoIiNGRjdBNTkiKSwKICAgICAgICAgICAgICAgIGFjY2VudENvbG9yID0gQ29sb3IucGFyc2VDb2xvcigiI0ZGRDE2NiIpLAogICAgICAgICAgICAgICAgdGV4dENvbG9yID0gQ29sb3IuV0hJVEUsCiAgICAgICAgICAgICAgICBjb3JuZXJSYWRpdXNEcCA9IDI2ZiwKICAgICAgICAgICAgICAgIHByZXNldE5hbWUgPSAiQXRhcmRlY2VyIgogICAgICAgICAgICApCiAgICAgICAgKSwKICAgICAgICBQcmVzZXQoCiAgICAgICAgICAgICJGb3RvIiwKICAgICAgICAgICAgV2lkZ2V0Q29uZmlnKAogICAgICAgICAgICAgICAgdGl0bGUgPSAiUmVjdWVyZG9zIiwKICAgICAgICAgICAgICAgIHN1YnRpdGxlID0gIlR1IGltYWdlbiBmYXZvcml0YSIsCiAgICAgICAgICAgICAgICBiYWRnZSA9ICLwn5O3IiwKICAgICAgICAgICAgICAgIGJnQ29sb3IgPSBDb2xvci5wYXJzZUNvbG9yKCIjMjIyMjIyIiksCiAgICAgICAgICAgICAgICBhY2NlbnRDb2xvciA9IENvbG9yLnBhcnNlQ29sb3IoIiNGRjZCRDYiKSwKICAgICAgICAgICAgICAgIGltYWdlRGltID0gMC4yMmYsCiAgICAgICAgICAgICAgICBncmFkaWVudE92ZXJsYXkgPSB0cnVlLAogICAgICAgICAgICAgICAgY29ybmVyUmFkaXVzRHAgPSAyMmYsCiAgICAgICAgICAgICAgICBwcmVzZXROYW1lID0gIkZvdG8iCiAgICAgICAgICAgICkKICAgICAgICApLAogICAgICAgIFByZXNldCgKICAgICAgICAgICAgIlJldHJvIiwKICAgICAgICAgICAgV2lkZ2V0Q29uZmlnKAogICAgICAgICAgICAgICAgdGl0bGUgPSAiVmludGFnZSBDbHViIiwKICAgICAgICAgICAgICAgIHN1YnRpdGxlID0gIkVkaWNpw7NuIGxpbWl0YWRhIiwKICAgICAgICAgICAgICAgIGJhZGdlID0gIuKYhSIsCiAgICAgICAgICAgICAgICBiZ0NvbG9yID0gQ29sb3IucGFyc2VDb2xvcigiIzJCMUQxNCIpLAogICAgICAgICAgICAgICAgdGV4dENvbG9yID0gQ29sb3IucGFyc2VDb2xvcigiI0ZGRThDMiIpLAogICAgICAgICAgICAgICAgYWNjZW50Q29sb3IgPSBDb2xvci5wYXJzZUNvbG9yKCIjRkZCMDAwIiksCiAgICAgICAgICAgICAgICBib3JkZXJDb2xvciA9IENvbG9yLnBhcnNlQ29sb3IoIiNGRkIwMDAiKSwKICAgICAgICAgICAgICAgIGJvcmRlcldpZHRoRHAgPSAyZiwKICAgICAgICAgICAgICAgIGNvcm5lclJhZGl1c0RwID0gMTBmLAogICAgICAgICAgICAgICAgcHJlc2V0TmFtZSA9ICJSZXRybyIKICAgICAgICAgICAgKQogICAgICAgICksCiAgICAgICAgUHJlc2V0KAogICAgICAgICAgICAiQm9zcXVlIiwKICAgICAgICAgICAgV2lkZ2V0Q29uZmlnKAogICAgICAgICAgICAgICAgdGl0bGUgPSAiTmF0dXJhbGV6YSIsCiAgICAgICAgICAgICAgICBzdWJ0aXRsZSA9ICJSZXNwaXJhIGhvbmRvIiwKICAgICAgICAgICAgICAgIGJhZGdlID0gIvCfjL8iLAogICAgICAgICAgICAgICAgYmdDb2xvciA9IENvbG9yLnBhcnNlQ29sb3IoIiMxMDM1MkIiKSwKICAgICAgICAgICAgICAgIHRleHRDb2xvciA9IENvbG9yLnBhcnNlQ29sb3IoIiNFOEZGRjciKSwKICAgICAgICAgICAgICAgIGFjY2VudENvbG9yID0gQ29sb3IucGFyc2VDb2xvcigiIzM1RTBDOCIpLAogICAgICAgICAgICAgICAgY29ybmVyUmFkaXVzRHAgPSAyNGYsCiAgICAgICAgICAgICAgICBwcmVzZXROYW1lID0gIkJvc3F1ZSIKICAgICAgICAgICAgKQogICAgICAgICkKICAgICkKCiAgICB2YWwgcGFsZXR0ZSA9IGxpc3RPZigKICAgICAgICAiIzFCMUUzNiIsICIjMTIwNjIyIiwgIiNGNEYxRUEiLCAiI0ZGRkZGRiIsICIjMDAwMDAwIiwKICAgICAgICAiIzdDNUNGRiIsICIjRkYyRTk3IiwgIiMwMEYwRkYiLCAiIzM1RTBDOCIsICIjRkZEMTY2IiwKICAgICAgICAiI0ZGN0E1OSIsICIjRkZCMDAwIiwgIiMxMDM1MkIiLCAiIzJCMUQxNCIsICIjRThGRkY3IgogICAgKQp9Cg==
+package com.androidcode.customwidgets
+
+import android.graphics.Color
+
+data class Preset(val name: String, val config: WidgetConfig)
+
+object Presets {
+    val all = listOf(
+        Preset(
+            "Neón",
+            WidgetConfig(
+                title = "Mi Widget",
+                subtitle = "Toca para personalizar",
+                badge = "✦",
+                bgColor = Color.parseColor("#1B1E36"),
+                accentColor = Color.parseColor("#7C5CFF"),
+                presetName = "Neón"
+            )
+        ),
+        Preset(
+            "Cyber",
+            WidgetConfig(
+                title = "CYBER MODE",
+                subtitle = "Sistema activo",
+                badge = "⚡",
+                bgColor = Color.parseColor("#120622"),
+                textColor = Color.parseColor("#00F0FF"),
+                accentColor = Color.parseColor("#FF2E97"),
+                borderColor = Color.parseColor("#00F0FF"),
+                borderWidthDp = 2f,
+                cornerRadiusDp = 14f,
+                presetName = "Cyber"
+            )
+        ),
+        Preset(
+            "Minimal",
+            WidgetConfig(
+                title = "Hola",
+                subtitle = "Menos es más",
+                badge = "",
+                bgColor = Color.parseColor("#F4F1EA"),
+                textColor = Color.parseColor("#1A1A1A"),
+                accentColor = Color.parseColor("#1A1A1A"),
+                gradientOverlay = false,
+                cornerRadiusDp = 28f,
+                imageDim = 0f,
+                presetName = "Minimal"
+            )
+        ),
+        Preset(
+            "Atardecer",
+            WidgetConfig(
+                title = "Buenas vibras",
+                subtitle = "Disfruta el día",
+                badge = "☀",
+                bgColor = Color.parseColor("#FF7A59"),
+                accentColor = Color.parseColor("#FFD166"),
+                textColor = Color.WHITE,
+                cornerRadiusDp = 26f,
+                presetName = "Atardecer"
+            )
+        ),
+        Preset(
+            "Foto",
+            WidgetConfig(
+                title = "Recuerdos",
+                subtitle = "Tu imagen favorita",
+                badge = "📷",
+                bgColor = Color.parseColor("#222222"),
+                accentColor = Color.parseColor("#FF6BD6"),
+                imageDim = 0.22f,
+                gradientOverlay = true,
+                cornerRadiusDp = 22f,
+                presetName = "Foto"
+            )
+        ),
+        Preset(
+            "Retro",
+            WidgetConfig(
+                title = "Vintage Club",
+                subtitle = "Edición limitada",
+                badge = "★",
+                bgColor = Color.parseColor("#2B1D14"),
+                textColor = Color.parseColor("#FFE8C2"),
+                accentColor = Color.parseColor("#FFB000"),
+                borderColor = Color.parseColor("#FFB000"),
+                borderWidthDp = 2f,
+                cornerRadiusDp = 10f,
+                presetName = "Retro"
+            )
+        ),
+        Preset(
+            "Bosque",
+            WidgetConfig(
+                title = "Naturaleza",
+                subtitle = "Respira hondo",
+                badge = "🌿",
+                bgColor = Color.parseColor("#10352B"),
+                textColor = Color.parseColor("#E8FFF7"),
+                accentColor = Color.parseColor("#35E0C8"),
+                cornerRadiusDp = 24f,
+                presetName = "Bosque"
+            )
+        )
+    )
+
+    val palette = listOf(
+        "#1B1E36", "#120622", "#F4F1EA", "#FFFFFF", "#000000",
+        "#7C5CFF", "#FF2E97", "#00F0FF", "#35E0C8", "#FFD166",
+        "#FF7A59", "#FFB000", "#10352B", "#2B1D14", "#E8FFF7"
+    )
+}

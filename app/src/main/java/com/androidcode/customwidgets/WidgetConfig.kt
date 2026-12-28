@@ -1,1 +1,127 @@
-cGFja2FnZSBjb20uYW5kcm9pZGNvZGUuY3VzdG9td2lkZ2V0cwoKaW1wb3J0IGFuZHJvaWQuY29udGVudC5Db250ZXh0CmltcG9ydCBhbmRyb2lkLmdyYXBoaWNzLkNvbG9yCmltcG9ydCBvcmcuanNvbi5KU09OT2JqZWN0CgpkYXRhIGNsYXNzIFdpZGdldENvbmZpZygKICAgIHZhbCB0aXRsZTogU3RyaW5nID0gIk1pIFdpZGdldCIsCiAgICB2YWwgc3VidGl0bGU6IFN0cmluZyA9ICJUb2NhIHBhcmEgcGVyc29uYWxpemFyIiwKICAgIHZhbCBiYWRnZTogU3RyaW5nID0gIuKcpiIsCiAgICB2YWwgYmdDb2xvcjogSW50ID0gQ29sb3IucGFyc2VDb2xvcigiIzFCMUUzNiIpLAogICAgdmFsIHRleHRDb2xvcjogSW50ID0gQ29sb3IuV0hJVEUsCiAgICB2YWwgYWNjZW50Q29sb3I6IEludCA9IENvbG9yLnBhcnNlQ29sb3IoIiM3QzVDRkYiKSwKICAgIHZhbCBjb3JuZXJSYWRpdXNEcDogRmxvYXQgPSAyNGYsCiAgICB2YWwgZm9udFNpemVTcDogRmxvYXQgPSAyMmYsCiAgICB2YWwgYWxpZ25tZW50OiBJbnQgPSAwLCAvLyAwID0gbGVmdCwgMSA9IGNlbnRlciwgMiA9IHJpZ2h0CiAgICB2YWwgaW1hZ2VEaW06IEZsb2F0ID0gMC4zNWYsCiAgICB2YWwgaW1hZ2VCbHVyOiBGbG9hdCA9IDBmLAogICAgdmFsIGdyYWRpZW50T3ZlcmxheTogQm9vbGVhbiA9IHRydWUsCiAgICB2YWwgc2hvd0Nsb2NrOiBCb29sZWFuID0gdHJ1ZSwKICAgIHZhbCBzaG93RGF0ZTogQm9vbGVhbiA9IHRydWUsCiAgICB2YWwgYm9yZGVyV2lkdGhEcDogRmxvYXQgPSAwZiwKICAgIHZhbCBib3JkZXJDb2xvcjogSW50ID0gQ29sb3IucGFyc2VDb2xvcigiIzdDNUNGRiIpLAogICAgdmFsIGltYWdlRmlsZTogU3RyaW5nPyA9IG51bGwsCiAgICB2YWwgY2xpY2tQYWNrYWdlOiBTdHJpbmc/ID0gbnVsbCwKICAgIHZhbCBjbGlja1VybDogU3RyaW5nPyA9IG51bGwsCiAgICB2YWwgcHJlc2V0TmFtZTogU3RyaW5nID0gIk5lw7NuIgopIHsKICAgIGZ1biB0b0pzb24oKTogU3RyaW5nID0gSlNPTk9iamVjdCgpLmFwcGx5IHsKICAgICAgICBwdXQoInRpdGxlIiwgdGl0bGUpCiAgICAgICAgcHV0KCJzdWJ0aXRsZSIsIHN1YnRpdGxlKQogICAgICAgIHB1dCgiYmFkZ2UiLCBiYWRnZSkKICAgICAgICBwdXQoImJnQ29sb3IiLCBiZ0NvbG9yKQogICAgICAgIHB1dCgidGV4dENvbG9yIiwgdGV4dENvbG9yKQogICAgICAgIHB1dCgiYWNjZW50Q29sb3IiLCBhY2NlbnRDb2xvcikKICAgICAgICBwdXQoImNvcm5lclJhZGl1c0RwIiwgY29ybmVyUmFkaXVzRHAudG9Eb3VibGUoKSkKICAgICAgICBwdXQoImZvbnRTaXplU3AiLCBmb250U2l6ZVNwLnRvRG91YmxlKCkpCiAgICAgICAgcHV0KCJhbGlnbm1lbnQiLCBhbGlnbm1lbnQpCiAgICAgICAgcHV0KCJpbWFnZURpbSIsIGltYWdlRGltLnRvRG91YmxlKCkpCiAgICAgICAgcHV0KCJncmFkaWVudE92ZXJsYXkiLCBncmFkaWVudE92ZXJsYXkpCiAgICAgICAgcHV0KCJzaG93Q2xvY2siLCBzaG93Q2xvY2spCiAgICAgICAgcHV0KCJzaG93RGF0ZSIsIHNob3dEYXRlKQogICAgICAgIHB1dCgiYm9yZGVyV2lkdGhEcCIsIGJvcmRlcldpZHRoRHAudG9Eb3VibGUoKSkKICAgICAgICBwdXQoImJvcmRlckNvbG9yIiwgYm9yZGVyQ29sb3IpCiAgICAgICAgcHV0KCJpbWFnZUZpbGUiLCBpbWFnZUZpbGUgPzogSlNPTk9iamVjdC5OVUxMKQogICAgICAgIHB1dCgiY2xpY2tQYWNrYWdlIiwgY2xpY2tQYWNrYWdlID86IEpTT05PYmplY3QuTlVMTCkKICAgICAgICBwdXQoImNsaWNrVXJsIiwgY2xpY2tVcmwgPzogSlNPTk9iamVjdC5OVUxMKQogICAgICAgIHB1dCgicHJlc2V0TmFtZSIsIHByZXNldE5hbWUpCiAgICB9LnRvU3RyaW5nKCkKCiAgICBjb21wYW5pb24gb2JqZWN0IHsKICAgICAgICBmdW4gZnJvbUpzb24oanNvbjogU3RyaW5nKTogV2lkZ2V0Q29uZmlnID0gdHJ5IHsKICAgICAgICAgICAgdmFsIG8gPSBKU09OT2JqZWN0KGpzb24pCiAgICAgICAgICAgIFdpZGdldENvbmZpZygKICAgICAgICAgICAgICAgIHRpdGxlID0gby5vcHRTdHJpbmcoInRpdGxlIiwgIk1pIFdpZGdldCIpLAogICAgICAgICAgICAgICAgc3VidGl0bGUgPSBvLm9wdFN0cmluZygic3VidGl0bGUiLCAiIiksCiAgICAgICAgICAgICAgICBiYWRnZSA9IG8ub3B0U3RyaW5nKCJiYWRnZSIsICIiKSwKICAgICAgICAgICAgICAgIGJnQ29sb3IgPSBvLm9wdEludCgiYmdDb2xvciIsIENvbG9yLnBhcnNlQ29sb3IoIiMxQjFFMzYiKSksCiAgICAgICAgICAgICAgICB0ZXh0Q29sb3IgPSBvLm9wdEludCgidGV4dENvbG9yIiwgQ29sb3IuV0hJVEUpLAogICAgICAgICAgICAgICAgYWNjZW50Q29sb3IgPSBvLm9wdEludCgiYWNjZW50Q29sb3IiLCBDb2xvci5wYXJzZUNvbG9yKCIjN0M1Q0ZGIikpLAogICAgICAgICAgICAgICAgY29ybmVyUmFkaXVzRHAgPSBvLm9wdERvdWJsZSgiY29ybmVyUmFkaXVzRHAiLCAyNC4wKS50b0Zsb2F0KCksCiAgICAgICAgICAgICAgICBmb250U2l6ZVNwID0gby5vcHREb3VibGUoImZvbnRTaXplU3AiLCAyMi4wKS50b0Zsb2F0KCksCiAgICAgICAgICAgICAgICBhbGlnbm1lbnQgPSBvLm9wdEludCgiYWxpZ25tZW50IiwgMCksCiAgICAgICAgICAgICAgICBpbWFnZURpbSA9IG8ub3B0RG91YmxlKCJpbWFnZURpbSIsIDAuMzUpLnRvRmxvYXQoKSwKICAgICAgICAgICAgICAgIGdyYWRpZW50T3ZlcmxheSA9IG8ub3B0Qm9vbGVhbigiZ3JhZGllbnRPdmVybGF5IiwgdHJ1ZSksCiAgICAgICAgICAgICAgICBzaG93Q2xvY2sgPSBvLm9wdEJvb2xlYW4oInNob3dDbG9jayIsIHRydWUpLAogICAgICAgICAgICAgICAgc2hvd0RhdGUgPSBvLm9wdEJvb2xlYW4oInNob3dEYXRlIiwgdHJ1ZSksCiAgICAgICAgICAgICAgICBib3JkZXJXaWR0aERwID0gby5vcHREb3VibGUoImJvcmRlcldpZHRoRHAiLCAwLjApLnRvRmxvYXQoKSwKICAgICAgICAgICAgICAgIGJvcmRlckNvbG9yID0gby5vcHRJbnQoImJvcmRlckNvbG9yIiwgQ29sb3IucGFyc2VDb2xvcigiIzdDNUNGRiIpKSwKICAgICAgICAgICAgICAgIGltYWdlRmlsZSA9IG8ub3B0TnVsbGFibGUoImltYWdlRmlsZSIpLAogICAgICAgICAgICAgICAgY2xpY2tQYWNrYWdlID0gby5vcHROdWxsYWJsZSgiY2xpY2tQYWNrYWdlIiksCiAgICAgICAgICAgICAgICBjbGlja1VybCA9IG8ub3B0TnVsbGFibGUoImNsaWNrVXJsIiksCiAgICAgICAgICAgICAgICBwcmVzZXROYW1lID0gby5vcHRTdHJpbmcoInByZXNldE5hbWUiLCAiUGVyc29uYWxpemFkbyIpCiAgICAgICAgICAgICkKICAgICAgICB9IGNhdGNoIChfOiBFeGNlcHRpb24pIHsKICAgICAgICAgICAgV2lkZ2V0Q29uZmlnKCkKICAgICAgICB9CgogICAgICAgIHByaXZhdGUgZnVuIEpTT05PYmplY3Qub3B0TnVsbGFibGUoa2V5OiBTdHJpbmcpOiBTdHJpbmc/IHsKICAgICAgICAgICAgdmFsIHYgPSBvcHQoa2V5KQogICAgICAgICAgICByZXR1cm4gaWYgKHYgPT0gbnVsbCB8fCB2ID09PSBKU09OT2JqZWN0Lk5VTEwpIG51bGwgZWxzZSB2LnRvU3RyaW5nKCkKICAgICAgICB9CiAgICB9Cn0KCm9iamVjdCBXaWRnZXRTdG9yZSB7CiAgICBwcml2YXRlIGNvbnN0IHZhbCBQUkVGUyA9ICJ3aWRnZXRzX2NoaWRvc19wcmVmcyIKICAgIHByaXZhdGUgY29uc3QgdmFsIElEU19LRVkgPSAid2lkZ2V0X2lkcyIKCiAgICBwcml2YXRlIGZ1biBwcmVmcyhjb250ZXh0OiBDb250ZXh0KSA9CiAgICAgICAgY29udGV4dC5nZXRTaGFyZWRQcmVmZXJlbmNlcyhQUkVGUywgQ29udGV4dC5NT0RFX1BSSVZBVEUpCgogICAgZnVuIGxvYWQoY29udGV4dDogQ29udGV4dCwgaWQ6IEludCk6IFdpZGdldENvbmZpZz8gPQogICAgICAgIHByZWZzKGNvbnRleHQpLmdldFN0cmluZygid2lkZ2V0XyRpZCIsIG51bGwpPy5sZXQgeyBXaWRnZXRDb25maWcuZnJvbUpzb24oaXQpIH0KCiAgICBmdW4gc2F2ZShjb250ZXh0OiBDb250ZXh0LCBpZDogSW50LCBjb25maWc6IFdpZGdldENvbmZpZykgewogICAgICAgIHByZWZzKGNvbnRleHQpLmVkaXQoKQogICAgICAgICAgICAucHV0U3RyaW5nKCJ3aWRnZXRfJGlkIiwgY29uZmlnLnRvSnNvbigpKQogICAgICAgICAgICAuYXBwbHkoKQogICAgICAgIHZhbCBpZHMgPSBwcmVmcyhjb250ZXh0KS5nZXRTdHJpbmdTZXQoSURTX0tFWSwgZW1wdHlTZXQoKSk/LnRvTXV0YWJsZVNldCgpID86IG11dGFibGVTZXRPZigpCiAgICAgICAgaWRzLmFkZChpZC50b1N0cmluZygpKQogICAgICAgIHByZWZzKGNvbnRleHQpLmVkaXQoKS5wdXRTdHJpbmdTZXQoSURTX0tFWSwgaWRzKS5hcHBseSgpCiAgICB9CgogICAgZnVuIGRlbGV0ZShjb250ZXh0OiBDb250ZXh0LCBpZDogSW50KSB7CiAgICAgICAgdmFsIGNvbmZpZyA9IGxvYWQoY29udGV4dCwgaWQpCiAgICAgICAgaWYgKGNvbmZpZz8uaW1hZ2VGaWxlICE9IG51bGwpIHsKICAgICAgICAgICAgaW1hZ2VGaWxlKGNvbnRleHQsIGNvbmZpZy5pbWFnZUZpbGUpLmRlbGV0ZSgpCiAgICAgICAgfQogICAgICAgIHByZWZzKGNvbnRleHQpLmVkaXQoKS5yZW1vdmUoIndpZGdldF8kaWQiKS5hcHBseSgpCiAgICAgICAgdmFsIGlkcyA9IHByZWZzKGNvbnRleHQpLmdldFN0cmluZ1NldChJRFNfS0VZLCBlbXB0eVNldCgpKT8udG9NdXRhYmxlU2V0KCkgPzogbXV0YWJsZVNldE9mKCkKICAgICAgICBpZHMucmVtb3ZlKGlkLnRvU3RyaW5nKCkpCiAgICAgICAgcHJlZnMoY29udGV4dCkuZWRpdCgpLnB1dFN0cmluZ1NldChJRFNfS0VZLCBpZHMpLmFwcGx5KCkKICAgIH0KCiAgICBmdW4gYWxsSWRzKGNvbnRleHQ6IENvbnRleHQpOiBMaXN0PEludD4gPQogICAgICAgIHByZWZzKGNvbnRleHQpLmdldFN0cmluZ1NldChJRFNfS0VZLCBlbXB0eVNldCgpKQogICAgICAgICAgICA/Lm1hcE5vdE51bGwgeyBpdC50b0ludE9yTnVsbCgpIH0KICAgICAgICAgICAgPy5zb3J0ZWQoKQogICAgICAgICAgICA/OiBlbXB0eUxpc3QoKQoKICAgIGZ1biBpbWFnZURpcihjb250ZXh0OiBDb250ZXh0KSA9CiAgICAgICAgamF2YS5pby5GaWxlKGNvbnRleHQuZmlsZXNEaXIsICJ3aWRnZXRfaW1hZ2VzIikuYXBwbHkgeyBta2RpcnMoKSB9CgogICAgZnVuIGltYWdlRmlsZShjb250ZXh0OiBDb250ZXh0LCBuYW1lOiBTdHJpbmcpID0KICAgICAgICBqYXZhLmlvLkZpbGUoaW1hZ2VEaXIoY29udGV4dCksIG5hbWUpCn0K
+package com.androidcode.customwidgets
+
+import android.content.Context
+import android.graphics.Color
+import org.json.JSONObject
+
+data class WidgetConfig(
+    val title: String = "Mi Widget",
+    val subtitle: String = "Toca para personalizar",
+    val badge: String = "✦",
+    val bgColor: Int = Color.parseColor("#1B1E36"),
+    val textColor: Int = Color.WHITE,
+    val accentColor: Int = Color.parseColor("#7C5CFF"),
+    val cornerRadiusDp: Float = 24f,
+    val fontSizeSp: Float = 22f,
+    val alignment: Int = 0, // 0 = left, 1 = center, 2 = right
+    val imageDim: Float = 0.35f,
+    val imageBlur: Float = 0f,
+    val gradientOverlay: Boolean = true,
+    val showClock: Boolean = true,
+    val showDate: Boolean = true,
+    val borderWidthDp: Float = 0f,
+    val borderColor: Int = Color.parseColor("#7C5CFF"),
+    val imageFile: String? = null,
+    val clickPackage: String? = null,
+    val clickUrl: String? = null,
+    val presetName: String = "Neón"
+) {
+    fun toJson(): String = JSONObject().apply {
+        put("title", title)
+        put("subtitle", subtitle)
+        put("badge", badge)
+        put("bgColor", bgColor)
+        put("textColor", textColor)
+        put("accentColor", accentColor)
+        put("cornerRadiusDp", cornerRadiusDp.toDouble())
+        put("fontSizeSp", fontSizeSp.toDouble())
+        put("alignment", alignment)
+        put("imageDim", imageDim.toDouble())
+        put("gradientOverlay", gradientOverlay)
+        put("showClock", showClock)
+        put("showDate", showDate)
+        put("borderWidthDp", borderWidthDp.toDouble())
+        put("borderColor", borderColor)
+        put("imageFile", imageFile ?: JSONObject.NULL)
+        put("clickPackage", clickPackage ?: JSONObject.NULL)
+        put("clickUrl", clickUrl ?: JSONObject.NULL)
+        put("presetName", presetName)
+    }.toString()
+
+    companion object {
+        fun fromJson(json: String): WidgetConfig = try {
+            val o = JSONObject(json)
+            WidgetConfig(
+                title = o.optString("title", "Mi Widget"),
+                subtitle = o.optString("subtitle", ""),
+                badge = o.optString("badge", ""),
+                bgColor = o.optInt("bgColor", Color.parseColor("#1B1E36")),
+                textColor = o.optInt("textColor", Color.WHITE),
+                accentColor = o.optInt("accentColor", Color.parseColor("#7C5CFF")),
+                cornerRadiusDp = o.optDouble("cornerRadiusDp", 24.0).toFloat(),
+                fontSizeSp = o.optDouble("fontSizeSp", 22.0).toFloat(),
+                alignment = o.optInt("alignment", 0),
+                imageDim = o.optDouble("imageDim", 0.35).toFloat(),
+                gradientOverlay = o.optBoolean("gradientOverlay", true),
+                showClock = o.optBoolean("showClock", true),
+                showDate = o.optBoolean("showDate", true),
+                borderWidthDp = o.optDouble("borderWidthDp", 0.0).toFloat(),
+                borderColor = o.optInt("borderColor", Color.parseColor("#7C5CFF")),
+                imageFile = o.optNullable("imageFile"),
+                clickPackage = o.optNullable("clickPackage"),
+                clickUrl = o.optNullable("clickUrl"),
+                presetName = o.optString("presetName", "Personalizado")
+            )
+        } catch (_: Exception) {
+            WidgetConfig()
+        }
+
+        private fun JSONObject.optNullable(key: String): String? {
+            val v = opt(key)
+            return if (v == null || v === JSONObject.NULL) null else v.toString()
+        }
+    }
+}
+
+object WidgetStore {
+    private const val PREFS = "widgets_chidos_prefs"
+    private const val IDS_KEY = "widget_ids"
+
+    private fun prefs(context: Context) =
+        context.getSharedPreferences(PREFS, Context.MODE_PRIVATE)
+
+    fun load(context: Context, id: Int): WidgetConfig? =
+        prefs(context).getString("widget_$id", null)?.let { WidgetConfig.fromJson(it) }
+
+    fun save(context: Context, id: Int, config: WidgetConfig) {
+        prefs(context).edit()
+            .putString("widget_$id", config.toJson())
+            .apply()
+        val ids = prefs(context).getStringSet(IDS_KEY, emptySet())?.toMutableSet() ?: mutableSetOf()
+        ids.add(id.toString())
+        prefs(context).edit().putStringSet(IDS_KEY, ids).apply()
+    }
+
+    fun delete(context: Context, id: Int) {
+        val config = load(context, id)
+        if (config?.imageFile != null) {
+            imageFile(context, config.imageFile).delete()
+        }
+        prefs(context).edit().remove("widget_$id").apply()
+        val ids = prefs(context).getStringSet(IDS_KEY, emptySet())?.toMutableSet() ?: mutableSetOf()
+        ids.remove(id.toString())
+        prefs(context).edit().putStringSet(IDS_KEY, ids).apply()
+    }
+
+    fun allIds(context: Context): List<Int> =
+        prefs(context).getStringSet(IDS_KEY, emptySet())
+            ?.mapNotNull { it.toIntOrNull() }
+            ?.sorted()
+            ?: emptyList()
+
+    fun imageDir(context: Context) =
+        java.io.File(context.filesDir, "widget_images").apply { mkdirs() }
+
+    fun imageFile(context: Context, name: String) =
+        java.io.File(imageDir(context), name)
+}

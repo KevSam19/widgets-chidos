@@ -1,1 +1,295 @@
-cGFja2FnZSBjb20uYW5kcm9pZGNvZGUuY3VzdG9td2lkZ2V0cwoKaW1wb3J0IGFuZHJvaWQuY29udGVudC5Db250ZXh0CmltcG9ydCBhbmRyb2lkLmdyYXBoaWNzLkJpdG1hcAppbXBvcnQgYW5kcm9pZC5ncmFwaGljcy5CaXRtYXBGYWN0b3J5CmltcG9ydCBhbmRyb2lkLmdyYXBoaWNzLkNhbnZhcwppbXBvcnQgYW5kcm9pZC5ncmFwaGljcy5Db2xvcgppbXBvcnQgYW5kcm9pZC5ncmFwaGljcy5MaW5lYXJHcmFkaWVudAppbXBvcnQgYW5kcm9pZC5ncmFwaGljcy5QYWludAppbXBvcnQgYW5kcm9pZC5ncmFwaGljcy5QYXRoCmltcG9ydCBhbmRyb2lkLmdyYXBoaWNzLlJlY3QKaW1wb3J0IGFuZHJvaWQuZ3JhcGhpY3MuUmVjdEYKaW1wb3J0IGFuZHJvaWQuZ3JhcGhpY3MuU2hhZGVyCmltcG9ydCBhbmRyb2lkLmdyYXBoaWNzLlR5cGVmYWNlCmltcG9ydCBhbmRyb2lkLm9zLkJ1aWxkCmltcG9ydCBhbmRyb2lkLnRleHQuTGF5b3V0CmltcG9ydCBhbmRyb2lkLnRleHQuU3RhdGljTGF5b3V0CmltcG9ydCBhbmRyb2lkLnRleHQuVGV4dFBhaW50CmltcG9ydCBqYXZhLnRleHQuU2ltcGxlRGF0ZUZvcm1hdAppbXBvcnQgamF2YS51dGlsLkRhdGUKaW1wb3J0IGphdmEudXRpbC5Mb2NhbGUKaW1wb3J0IGtvdGxpbi5tYXRoLm1pbgoKb2JqZWN0IFdpZGdldFJlbmRlcmVyIHsKCiAgICBmdW4gcmVuZGVyKGNvbnRleHQ6IENvbnRleHQsIGNmZzogV2lkZ2V0Q29uZmlnLCB3aWR0aFB4OiBJbnQsIGhlaWdodFB4OiBJbnQpOiBCaXRtYXAgewogICAgICAgIHZhbCBkZW5zaXR5ID0gY29udGV4dC5yZXNvdXJjZXMuZGlzcGxheU1ldHJpY3MuZGVuc2l0eQogICAgICAgIHZhbCB3ID0gd2lkdGhQeC5jb2VyY2VJbigxLCAxNDAwKQogICAgICAgIHZhbCBoID0gaGVpZ2h0UHguY29lcmNlSW4oMSwgMTQwMCkKICAgICAgICB2YWwgYml0bWFwID0gQml0bWFwLmNyZWF0ZUJpdG1hcCh3LCBoLCBCaXRtYXAuQ29uZmlnLkFSR0JfODg4OCkKICAgICAgICB2YWwgY2FudmFzID0gQ2FudmFzKGJpdG1hcCkKICAgICAgICB2YWwgcmFkaXVzID0gbWluKGNmZy5jb3JuZXJSYWRpdXNEcCAqIGRlbnNpdHksIG1pbih3LCBoKSAvIDJmKQogICAgICAgIHZhbCBjbGlwID0gUGF0aCgpLmFwcGx5IHsKICAgICAgICAgICAgYWRkUm91bmRSZWN0KDBmLCAwZiwgdy50b0Zsb2F0KCksIGgudG9GbG9hdCgpLCByYWRpdXMsIHJhZGl1cywgUGF0aC5EaXJlY3Rpb24uQ1cpCiAgICAgICAgfQoKICAgICAgICBjYW52YXMuc2F2ZSgpCiAgICAgICAgY2FudmFzLmNsaXBQYXRoKGNsaXApCgogICAgICAgIC8vIEZvbmRvOiBmb3RvIG8gY29sb3IKICAgICAgICB2YWwgcGhvdG8gPSBsb2FkUGhvdG8oY29udGV4dCwgY2ZnLmltYWdlRmlsZSwgdywgaCkKICAgICAgICBpZiAocGhvdG8gIT0gbnVsbCkgewogICAgICAgICAgICBkcmF3Q292ZXIoY2FudmFzLCBwaG90bywgdywgaCkKICAgICAgICAgICAgdmFsIGRpbSA9IChjZmcuaW1hZ2VEaW0gKiAyNTUpLnRvSW50KCkuY29lcmNlSW4oMCwgMjU1KQogICAgICAgICAgICBpZiAoZGltID4gMCkgewogICAgICAgICAgICAgICAgY2FudmFzLmRyYXdDb2xvcihDb2xvci5hcmdiKGRpbSwgMCwgMCwgMCkpCiAgICAgICAgICAgIH0KICAgICAgICB9IGVsc2UgewogICAgICAgICAgICBjYW52YXMuZHJhd0NvbG9yKGNmZy5iZ0NvbG9yKQogICAgICAgICAgICBpZiAoY2ZnLmdyYWRpZW50T3ZlcmxheSkgewogICAgICAgICAgICAgICAgdmFsIGRhcmsgPSBkYXJrZW4oY2ZnLmJnQ29sb3IsIDAuNTVmKQogICAgICAgICAgICAgICAgY2FudmFzLmRyYXdSZWN0KAogICAgICAgICAgICAgICAgICAgIDBmLCAwZiwgdy50b0Zsb2F0KCksIGgudG9GbG9hdCgpLAogICAgICAgICAgICAgICAgICAgIFBhaW50KFBhaW50LkFOVElfQUxJQVNfRkxBRykuYXBwbHkgewogICAgICAgICAgICAgICAgICAgICAgICBzaGFkZXIgPSBMaW5lYXJHcmFkaWVudCgKICAgICAgICAgICAgICAgICAgICAgICAgICAgIDBmLCAwZiwgdy50b0Zsb2F0KCksIGgudG9GbG9hdCgpLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgY2ZnLmJnQ29sb3IsIGRhcmssIFNoYWRlci5UaWxlTW9kZS5DTEFNUAogICAgICAgICAgICAgICAgICAgICAgICApCiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgKQogICAgICAgICAgICB9CiAgICAgICAgfQoKICAgICAgICBpZiAoY2ZnLmdyYWRpZW50T3ZlcmxheSAmJiBwaG90byAhPSBudWxsKSB7CiAgICAgICAgICAgIGNhbnZhcy5kcmF3UmVjdCgKICAgICAgICAgICAgICAgIDBmLCAwZiwgdy50b0Zsb2F0KCksIGgudG9GbG9hdCgpLAogICAgICAgICAgICAgICAgUGFpbnQoUGFpbnQuQU5USV9BTElBU19GTEFHKS5hcHBseSB7CiAgICAgICAgICAgICAgICAgICAgc2hhZGVyID0gTGluZWFyR3JhZGllbnQoCiAgICAgICAgICAgICAgICAgICAgICAgIDBmLCBoICogMC4yNWYsIDBmLCBoLnRvRmxvYXQoKSwKICAgICAgICAgICAgICAgICAgICAgICAgQ29sb3IuVFJBTlNQQVJFTlQsIENvbG9yLmFyZ2IoMjA1LCAwLCAwLCAwKSwgU2hhZGVyLlRpbGVNb2RlLkNMQU1QCiAgICAgICAgICAgICAgICAgICAgKQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICApCiAgICAgICAgfQoKICAgICAgICAvLyBDb250ZW5pZG8KICAgICAgICB2YWwgc2hvcnRTaWRlID0gbWluKHcsIGgpCiAgICAgICAgdmFsIHNjYWxlID0gKHNob3J0U2lkZSAvICgxODBmICogZGVuc2l0eSkpLmNvZXJjZUluKDAuNTJmLCAxLjNmKQogICAgICAgIHZhbCBwYWQgPSAoMTRmICogZGVuc2l0eSAqIHNjYWxlKS5jb2VyY2VJbig4Ziwgc2hvcnRTaWRlICogMC4xZikKICAgICAgICB2YWwgdGlueSA9IHNob3J0U2lkZSA8IDEzMGYgKiBkZW5zaXR5CgogICAgICAgIHZhbCBhbGlnbiA9IHdoZW4gKGNmZy5hbGlnbm1lbnQpIHsKICAgICAgICAgICAgMSAtPiBMYXlvdXQuQWxpZ25tZW50LkFMSUdOX0NFTlRFUgogICAgICAgICAgICAyIC0+IExheW91dC5BbGlnbm1lbnQuQUxJR05fT1BQT1NJVEUKICAgICAgICAgICAgZWxzZSAtPiBMYXlvdXQuQWxpZ25tZW50LkFMSUdOX05PUk1BTAogICAgICAgIH0KCiAgICAgICAgdmFsIGNsb2NrUGFpbnQgPSBUZXh0UGFpbnQoUGFpbnQuQU5USV9BTElBU19GTEFHKS5hcHBseSB7CiAgICAgICAgICAgIGNvbG9yID0gY2ZnLnRleHRDb2xvcgogICAgICAgICAgICB0eXBlZmFjZSA9IFR5cGVmYWNlLkRFRkFVTFRfQk9MRAogICAgICAgICAgICB0ZXh0U2l6ZSA9IDE5ZiAqIGRlbnNpdHkgKiBzY2FsZQogICAgICAgICAgICBzZXRTaGFkb3dMYXllcig0ZiAqIGRlbnNpdHksIDBmLCAxZiAqIGRlbnNpdHksIENvbG9yLmFyZ2IoMTIwLCAwLCAwLCAwKSkKICAgICAgICB9CiAgICAgICAgdmFsIGRhdGVQYWludCA9IFRleHRQYWludChQYWludC5BTlRJX0FMSUFTX0ZMQUcpLmFwcGx5IHsKICAgICAgICAgICAgY29sb3IgPSBjZmcudGV4dENvbG9yCiAgICAgICAgICAgIGFscGhhID0gMjEwCiAgICAgICAgICAgIHRleHRTaXplID0gMTAuNWYgKiBkZW5zaXR5ICogc2NhbGUKICAgICAgICAgICAgc2V0U2hhZG93TGF5ZXIoM2YgKiBkZW5zaXR5LCAwZiwgMWYgKiBkZW5zaXR5LCBDb2xvci5hcmdiKDEyMCwgMCwgMCwgMCkpCiAgICAgICAgfQogICAgICAgIHZhbCBiYWRnZVBhaW50ID0gVGV4dFBhaW50KFBhaW50LkFOVElfQUxJQVNfRkxBRykuYXBwbHkgewogICAgICAgICAgICBjb2xvciA9IENvbG9yLldISVRFCiAgICAgICAgICAgIHR5cGVmYWNlID0gVHlwZWZhY2UuREVGQVVMVF9CT0xECiAgICAgICAgICAgIHRleHRTaXplID0gMTFmICogZGVuc2l0eSAqIHNjYWxlCiAgICAgICAgfQogICAgICAgIHZhbCB0aXRsZVBhaW50ID0gVGV4dFBhaW50KFBhaW50LkFOVElfQUxJQVNfRkxBRykuYXBwbHkgewogICAgICAgICAgICBjb2xvciA9IGNmZy50ZXh0Q29sb3IKICAgICAgICAgICAgdHlwZWZhY2UgPSBUeXBlZmFjZS5ERUZBVUxUX0JPTEQKICAgICAgICAgICAgdGV4dFNpemUgPSAoY2ZnLmZvbnRTaXplU3AgKiBkZW5zaXR5ICogc2NhbGUpLmNvZXJjZUluKDExZiAqIGRlbnNpdHksIGggKiAwLjQyZikKICAgICAgICAgICAgc2V0U2hhZG93TGF5ZXIoNmYgKiBkZW5zaXR5LCAwZiwgMmYgKiBkZW5zaXR5LCBDb2xvci5hcmdiKDE1MCwgMCwgMCwgMCkpCiAgICAgICAgfQogICAgICAgIHZhbCBzdWJ0aXRsZVBhaW50ID0gVGV4dFBhaW50KFBhaW50LkFOVElfQUxJQVNfRkxBRykuYXBwbHkgewogICAgICAgICAgICBjb2xvciA9IGNmZy50ZXh0Q29sb3IKICAgICAgICAgICAgYWxwaGEgPSAyMjUKICAgICAgICAgICAgdGV4dFNpemUgPSAxMi41ZiAqIGRlbnNpdHkgKiBzY2FsZQogICAgICAgICAgICBzZXRTaGFkb3dMYXllcig0ZiAqIGRlbnNpdHksIDBmLCAxZiAqIGRlbnNpdHksIENvbG9yLmFyZ2IoMTMwLCAwLCAwLCAwKSkKICAgICAgICB9CgogICAgICAgIHZhbCBub3cgPSBEYXRlKCkKICAgICAgICB2YWwgdGltZVRleHQgPSBTaW1wbGVEYXRlRm9ybWF0KCJISDptbSIsIExvY2FsZS5nZXREZWZhdWx0KCkpLmZvcm1hdChub3cpCiAgICAgICAgdmFsIGRhdGVUZXh0ID0gU2ltcGxlRGF0ZUZvcm1hdCgiRUVFIGQgTU1NIiwgTG9jYWxlLmdldERlZmF1bHQoKSkuZm9ybWF0KG5vdykKICAgICAgICAgICAgLnJlcGxhY2VGaXJzdENoYXIgeyBpdC51cHBlcmNhc2VDaGFyKCkgfQoKICAgICAgICB2YXIgdG9wWSA9IHBhZAogICAgICAgIGlmICghdGlueSkgewogICAgICAgICAgICAvLyBJbnNpZ25pYQogICAgICAgICAgICB2YWwgYmFkZ2UgPSBjZmcuYmFkZ2UudHJpbSgpCiAgICAgICAgICAgIGlmIChiYWRnZS5pc05vdEVtcHR5KCkpIHsKICAgICAgICAgICAgICAgIHZhbCBidyA9IGJhZGdlUGFpbnQubWVhc3VyZVRleHQoYmFkZ2UpICsgMTZmICogZGVuc2l0eSAqIHNjYWxlCiAgICAgICAgICAgICAgICB2YWwgYmggPSAyMGYgKiBkZW5zaXR5ICogc2NhbGUKICAgICAgICAgICAgICAgIHZhbCBieCA9IHdoZW4gKGNmZy5hbGlnbm1lbnQpIHsKICAgICAgICAgICAgICAgICAgICAxIC0+ICh3IC0gYncpIC8gMmYKICAgICAgICAgICAgICAgICAgICAyIC0+IHcgLSBwYWQgLSBidwogICAgICAgICAgICAgICAgICAgIGVsc2UgLT4gcGFkCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICBjYW52YXMuZHJhd1JvdW5kUmVjdCgKICAgICAgICAgICAgICAgICAgICBSZWN0RihieCwgdG9wWSwgYnggKyBidywgdG9wWSArIGJoKSwgYmggLyAyZiwgYmggLyAyZiwKICAgICAgICAgICAgICAgICAgICBQYWludChQYWludC5BTlRJX0FMSUFTX0ZMQUcpLmFwcGx5IHsgY29sb3IgPSBjZmcuYWNjZW50Q29sb3IgfQogICAgICAgICAgICAgICAgKQogICAgICAgICAgICAgICAgY2FudmFzLmRyYXdUZXh0KAogICAgICAgICAgICAgICAgICAgIGJhZGdlLAogICAgICAgICAgICAgICAgICAgIGJ4ICsgYncgLyAyZiAtIGJhZGdlUGFpbnQubWVhc3VyZVRleHQoYmFkZ2UpIC8gMmYsCiAgICAgICAgICAgICAgICAgICAgdG9wWSArIGJoIC8gMmYgKyBiYWRnZVBhaW50LnRleHRTaXplICogMC4zNWYsCiAgICAgICAgICAgICAgICAgICAgYmFkZ2VQYWludAogICAgICAgICAgICAgICAgKQogICAgICAgICAgICB9CgogICAgICAgICAgICAvLyBSZWxvagogICAgICAgICAgICBpZiAoY2ZnLnNob3dDbG9jaykgewogICAgICAgICAgICAgICAgdmFsIGNsb2NrWCA9IGlmIChjZmcuYWxpZ25tZW50ID09IDIgJiYgYmFkZ2UuaXNOb3RFbXB0eSgpKSBwYWQgZWxzZSB3IC0gcGFkCiAgICAgICAgICAgICAgICB2YWwgY2xvY2tBbGlnbiA9IGlmIChjZmcuYWxpZ25tZW50ID09IDIgJiYgYmFkZ2UuaXNOb3RFbXB0eSgpKQogICAgICAgICAgICAgICAgICAgIExheW91dC5BbGlnbm1lbnQuQUxJR05fTk9STUFMIGVsc2UgTGF5b3V0LkFsaWdubWVudC5BTElHTl9PUFBPU0lURQogICAgICAgICAgICAgICAgdmFsIGNsb2NrTGF5b3V0ID0gc3RhdGljTGF5b3V0KHRpbWVUZXh0LCBjbG9ja1BhaW50LCB3IC0gMiAqIHBhZCwgY2xvY2tBbGlnbikKICAgICAgICAgICAgICAgIHZhbCBjbG9ja1cgPSBjbG9ja0xheW91dC53aWR0aC50b0Zsb2F0KCkKICAgICAgICAgICAgICAgIHZhbCBjeCA9IHdoZW4gKGNsb2NrQWxpZ24pIHsKICAgICAgICAgICAgICAgICAgICBMYXlvdXQuQWxpZ25tZW50LkFMSUdOX09QUE9TSVRFIC0+IGNsb2NrWCAtIGNsb2NrVwogICAgICAgICAgICAgICAgICAgIExheW91dC5BbGlnbm1lbnQuQUxJR05fQ0VOVEVSIC0+ICh3IC0gY2xvY2tXKSAvIDJmCiAgICAgICAgICAgICAgICAgICAgZWxzZSAtPiBjbG9ja1gKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIGNhbnZhcy5zYXZlKCkKICAgICAgICAgICAgICAgIGNhbnZhcy50cmFuc2xhdGUoY3gsIHRvcFkgLSAyZiAqIGRlbnNpdHkgKiBzY2FsZSkKICAgICAgICAgICAgICAgIGNsb2NrTGF5b3V0LmRyYXcoY2FudmFzKQogICAgICAgICAgICAgICAgY2FudmFzLnJlc3RvcmUoKQoKICAgICAgICAgICAgICAgIGlmIChjZmcuc2hvd0RhdGUpIHsKICAgICAgICAgICAgICAgICAgICB2YWwgZGF0ZUxheW91dCA9IHN0YXRpY0xheW91dChkYXRlVGV4dCwgZGF0ZVBhaW50LCB3IC0gMiAqIHBhZCwgY2xvY2tBbGlnbikKICAgICAgICAgICAgICAgICAgICB2YWwgZHggPSB3aGVuIChjbG9ja0FsaWduKSB7CiAgICAgICAgICAgICAgICAgICAgICAgIExheW91dC5BbGlnbm1lbnQuQUxJR05fT1BQT1NJVEUgLT4gY2xvY2tYIC0gZGF0ZUxheW91dC53aWR0aAogICAgICAgICAgICAgICAgICAgICAgICBMYXlvdXQuQWxpZ25tZW50LkFMSUdOX0NFTlRFUiAtPiAodyAtIGRhdGVMYXlvdXQud2lkdGgpIC8gMmYKICAgICAgICAgICAgICAgICAgICAgICAgZWxzZSAtPiBjbG9ja1gKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgY2FudmFzLnNhdmUoKQogICAgICAgICAgICAgICAgICAgIGNhbnZhcy50cmFuc2xhdGUoZHgsIHRvcFkgKyBjbG9ja0xheW91dC5oZWlnaHQgLSAyZiAqIGRlbnNpdHkgKiBzY2FsZSkKICAgICAgICAgICAgICAgICAgICBkYXRlTGF5b3V0LmRyYXcoY2FudmFzKQogICAgICAgICAgICAgICAgICAgIGNhbnZhcy5yZXN0b3JlKCkKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgICAgICB0b3BZICs9IDQ2ZiAqIGRlbnNpdHkgKiBzY2FsZQogICAgICAgIH0gZWxzZSBpZiAoY2ZnLnNob3dDbG9jaykgewogICAgICAgICAgICB2YWwgY2xvY2tMYXlvdXQgPSBzdGF0aWNMYXlvdXQodGltZVRleHQsIGNsb2NrUGFpbnQsIHcgLSAyICogcGFkLCBhbGlnbikKICAgICAgICAgICAgY2FudmFzLnNhdmUoKQogICAgICAgICAgICBjYW52YXMudHJhbnNsYXRlKHBhZCwgdG9wWSkKICAgICAgICAgICAgY2xvY2tMYXlvdXQuZHJhdyhjYW52YXMpCiAgICAgICAgICAgIGNhbnZhcy5yZXN0b3JlKCkKICAgICAgICAgICAgdG9wWSArPSBjbG9ja0xheW91dC5oZWlnaHQgKyA0ZiAqIGRlbnNpdHkKICAgICAgICB9CgogICAgICAgIC8vIFTDrXR1bG8geSBzdWJ0w610dWxvIGFiYWpvCiAgICAgICAgdmFsIGF2YWlsYWJsZUJvdHRvbSA9IChoIC0gdG9wWSAtIHBhZCkuY29lcmNlQXRMZWFzdCgxMmYpCiAgICAgICAgdmFsIHRpdGxlTWF4TGluZXMgPSBpZiAodGlueSkgMiBlbHNlIDMKICAgICAgICB2YWwgdGl0bGVMYXlvdXQgPSBzdGF0aWNMYXlvdXQoCiAgICAgICAgICAgIGNmZy50aXRsZS5pZkJsYW5rIHsgIk1pIFdpZGdldCIgfSwgdGl0bGVQYWludCwgdyAtIDIgKiBwYWQsIGFsaWduLCB0aXRsZU1heExpbmVzCiAgICAgICAgKQogICAgICAgIHZhbCB0aXRsZVkgPSBoIC0gcGFkIC0gdGl0bGVMYXlvdXQuaGVpZ2h0IC0gKAogICAgICAgICAgICBpZiAoIXRpbnkgJiYgY2ZnLnN1YnRpdGxlLmlzTm90QmxhbmsoKSkgMjBmICogZGVuc2l0eSAqIHNjYWxlIGVsc2UgMGYKICAgICAgICApLmNvZXJjZUF0TW9zdChhdmFpbGFibGVCb3R0b20gKiAwLjM1ZikKCiAgICAgICAgY2FudmFzLnNhdmUoKQogICAgICAgIGNhbnZhcy50cmFuc2xhdGUocGFkLCBtYXhPZih0b3BZLCB0aXRsZVkpKQogICAgICAgIHRpdGxlTGF5b3V0LmRyYXcoY2FudmFzKQogICAgICAgIGNhbnZhcy5yZXN0b3JlKCkKCiAgICAgICAgaWYgKCF0aW55ICYmIGNmZy5zdWJ0aXRsZS5pc05vdEJsYW5rKCkpIHsKICAgICAgICAgICAgdmFsIHN1YkxheW91dCA9IHN0YXRpY0xheW91dCgKICAgICAgICAgICAgICAgIGNmZy5zdWJ0aXRsZSwgc3VidGl0bGVQYWludCwgdyAtIDIgKiBwYWQsIGFsaWduLCAyCiAgICAgICAgICAgICkKICAgICAgICAgICAgdmFsIHN1YlkgPSAobWF4T2YodG9wWSwgdGl0bGVZKSArIHRpdGxlTGF5b3V0LmhlaWdodCArIDRmICogZGVuc2l0eSAqIHNjYWxlKQogICAgICAgICAgICAgICAgLmNvZXJjZUF0TW9zdChoIC0gcGFkIC0gc3ViTGF5b3V0LmhlaWdodCkKICAgICAgICAgICAgY2FudmFzLnNhdmUoKQogICAgICAgICAgICBjYW52YXMudHJhbnNsYXRlKHBhZCwgc3ViWSkKICAgICAgICAgICAgc3ViTGF5b3V0LmRyYXcoY2FudmFzKQogICAgICAgICAgICBjYW52YXMucmVzdG9yZSgpCiAgICAgICAgfQoKICAgICAgICBjYW52YXMucmVzdG9yZSgpCgogICAgICAgIC8vIEJvcmRlCiAgICAgICAgaWYgKGNmZy5ib3JkZXJXaWR0aERwID4gMGYpIHsKICAgICAgICAgICAgdmFsIHN0cm9rZSA9IChjZmcuYm9yZGVyV2lkdGhEcCAqIGRlbnNpdHkpLmNvZXJjZUF0TW9zdChyYWRpdXMuY29lcmNlQXRMZWFzdCgxZikpCiAgICAgICAgICAgIGNhbnZhcy5kcmF3Um91bmRSZWN0KAogICAgICAgICAgICAgICAgUmVjdEYoc3Ryb2tlIC8gMmYsIHN0cm9rZSAvIDJmLCB3IC0gc3Ryb2tlIC8gMmYsIGggLSBzdHJva2UgLyAyZiksCiAgICAgICAgICAgICAgICAocmFkaXVzIC0gc3Ryb2tlIC8gMmYpLmNvZXJjZUF0TGVhc3QoMGYpLAogICAgICAgICAgICAgICAgKHJhZGl1cyAtIHN0cm9rZSAvIDJmKS5jb2VyY2VBdExlYXN0KDBmKSwKICAgICAgICAgICAgICAgIFBhaW50KFBhaW50LkFOVElfQUxJQVNfRkxBRykuYXBwbHkgewogICAgICAgICAgICAgICAgICAgIGNvbG9yID0gY2ZnLmJvcmRlckNvbG9yCiAgICAgICAgICAgICAgICAgICAgc3R5bGUgPSBQYWludC5TdHlsZS5TVFJPS0UKICAgICAgICAgICAgICAgICAgICBzdHJva2VXaWR0aCA9IHN0cm9rZQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICApCiAgICAgICAgfQoKICAgICAgICByZXR1cm4gYml0bWFwCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gc3RhdGljTGF5b3V0KAogICAgICAgIHRleHQ6IFN0cmluZywKICAgICAgICBwYWludDogVGV4dFBhaW50LAogICAgICAgIHdpZHRoOiBJbnQsCiAgICAgICAgYWxpZ25tZW50OiBMYXlvdXQuQWxpZ25tZW50LAogICAgICAgIG1heExpbmVzOiBJbnQgPSAyCiAgICApOiBTdGF0aWNMYXlvdXQgewogICAgICAgIHZhbCB3ID0gd2lkdGguY29lcmNlQXRMZWFzdCgxMCkKICAgICAgICByZXR1cm4gaWYgKEJ1aWxkLlZFUlNJT04uU0RLX0lOVCA+PSBCdWlsZC5WRVJTSU9OX0NPREVTLk0pIHsKICAgICAgICAgICAgU3RhdGljTGF5b3V0LkJ1aWxkZXIub2J0YWluKHRleHQsIDAsIHRleHQubGVuZ3RoLCBwYWludCwgdykKICAgICAgICAgICAgICAgIC5zZXRBbGlnbm1lbnQoYWxpZ25tZW50KQogICAgICAgICAgICAgICAgLnNldExpbmVTcGFjaW5nKDBmLCAxLjA1ZikKICAgICAgICAgICAgICAgIC5zZXRJbmNsdWRlUGFkKGZhbHNlKQogICAgICAgICAgICAgICAgLnNldE1heExpbmVzKG1heExpbmVzKQogICAgICAgICAgICAgICAgLnNldEVsbGlwc2l6ZShhbmRyb2lkLnRleHQuVGV4dFV0aWxzLlRydW5jYXRlQXQuRU5EKQogICAgICAgICAgICAgICAgLmJ1aWxkKCkKICAgICAgICB9IGVsc2UgewogICAgICAgICAgICBAU3VwcHJlc3MoIkRFUFJFQ0FUSU9OIikKICAgICAgICAgICAgU3RhdGljTGF5b3V0KAogICAgICAgICAgICAgICAgdGV4dCwgcGFpbnQsIHcsIGFsaWdubWVudCwgMS4wNWYsIDBmLCBmYWxzZSwKICAgICAgICAgICAgICAgIGFuZHJvaWQudGV4dC5UZXh0VXRpbHMuVHJ1bmNhdGVBdC5FTkQsIG1heExpbmVzCiAgICAgICAgICAgICkKICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSBmdW4gbG9hZFBob3RvKGNvbnRleHQ6IENvbnRleHQsIGZpbGVOYW1lOiBTdHJpbmc/LCB3OiBJbnQsIGg6IEludCk6IEJpdG1hcD8gewogICAgICAgIGlmIChmaWxlTmFtZSA9PSBudWxsKSByZXR1cm4gbnVsbAogICAgICAgIHZhbCBmaWxlID0gV2lkZ2V0U3RvcmUuaW1hZ2VGaWxlKGNvbnRleHQsIGZpbGVOYW1lKQogICAgICAgIGlmICghZmlsZS5leGlzdHMoKSkgcmV0dXJuIG51bGwKICAgICAgICByZXR1cm4gdHJ5IHsKICAgICAgICAgICAgdmFsIGJvdW5kcyA9IEJpdG1hcEZhY3RvcnkuT3B0aW9ucygpLmFwcGx5IHsgaW5KdXN0RGVjb2RlQm91bmRzID0gdHJ1ZSB9CiAgICAgICAgICAgIEJpdG1hcEZhY3RvcnkuZGVjb2RlRmlsZShmaWxlLmFic29sdXRlUGF0aCwgYm91bmRzKQogICAgICAgICAgICB2YWwgcmF0aW8gPSBtYXhPZigKICAgICAgICAgICAgICAgIGJvdW5kcy5vdXRXaWR0aCAvIHcudG9GbG9hdCgpLmNvZXJjZUF0TGVhc3QoMWYpLAogICAgICAgICAgICAgICAgYm91bmRzLm91dEhlaWdodCAvIGgudG9GbG9hdCgpLmNvZXJjZUF0TGVhc3QoMWYpCiAgICAgICAgICAgICkKICAgICAgICAgICAgdmFsIHNhbXBsZSA9IG1heE9mKDEsIChyYXRpbyAvIDJmKS50b0ludCgpKQogICAgICAgICAgICB2YWwgb3B0cyA9IEJpdG1hcEZhY3RvcnkuT3B0aW9ucygpLmFwcGx5IHsgaW5TYW1wbGVTaXplID0gc2FtcGxlIH0KICAgICAgICAgICAgQml0bWFwRmFjdG9yeS5kZWNvZGVGaWxlKGZpbGUuYWJzb2x1dGVQYXRoLCBvcHRzKQogICAgICAgIH0gY2F0Y2ggKF86IEV4Y2VwdGlvbikgewogICAgICAgICAgICBudWxsCiAgICAgICAgfQogICAgfQoKICAgIHByaXZhdGUgZnVuIGRyYXdDb3ZlcihjYW52YXM6IENhbnZhcywgc3JjOiBCaXRtYXAsIHc6IEludCwgaDogSW50KSB7CiAgICAgICAgdmFsIHNjYWxlID0gbWF4T2YodyAvIHNyYy53aWR0aC50b0Zsb2F0KCksIGggLyBzcmMuaGVpZ2h0LnRvRmxvYXQoKSkKICAgICAgICB2YWwgZHcgPSBzcmMud2lkdGggKiBzY2FsZQogICAgICAgIHZhbCBkaCA9IHNyYy5oZWlnaHQgKiBzY2FsZQogICAgICAgIHZhbCBkeCA9ICh3IC0gZHcpIC8gMmYKICAgICAgICB2YWwgZHkgPSAoaCAtIGRoKSAvIDJmCiAgICAgICAgdmFsIHNyY1JlY3QgPSBSZWN0KDAsIDAsIHNyYy53aWR0aCwgc3JjLmhlaWdodCkKICAgICAgICB2YWwgZHN0UmVjdCA9IFJlY3RGKGR4LCBkeSwgZHggKyBkdywgZHkgKyBkaCkKICAgICAgICBjYW52YXMuZHJhd0JpdG1hcChzcmMsIHNyY1JlY3QsIGRzdFJlY3QsIG51bGwpCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gZGFya2VuKGNvbG9yOiBJbnQsIGZhY3RvcjogRmxvYXQpOiBJbnQgewogICAgICAgIHZhbCByID0gKENvbG9yLnJlZChjb2xvcikgKiAoMSAtIGZhY3RvcikpLnRvSW50KCkKICAgICAgICB2YWwgZyA9IChDb2xvci5ncmVlbihjb2xvcikgKiAoMSAtIGZhY3RvcikpLnRvSW50KCkKICAgICAgICB2YWwgYiA9IChDb2xvci5ibHVlKGNvbG9yKSAqICgxIC0gZmFjdG9yKSkudG9JbnQoKQogICAgICAgIHJldHVybiBDb2xvci5yZ2IociwgZywgYikKICAgIH0KfQo=
+package com.androidcode.customwidgets
+
+import android.content.Context
+import android.graphics.Bitmap
+import android.graphics.BitmapFactory
+import android.graphics.Canvas
+import android.graphics.Color
+import android.graphics.LinearGradient
+import android.graphics.Paint
+import android.graphics.Path
+import android.graphics.Rect
+import android.graphics.RectF
+import android.graphics.Shader
+import android.graphics.Typeface
+import android.os.Build
+import android.text.Layout
+import android.text.StaticLayout
+import android.text.TextPaint
+import java.text.SimpleDateFormat
+import java.util.Date
+import java.util.Locale
+import kotlin.math.min
+
+object WidgetRenderer {
+
+    fun render(context: Context, cfg: WidgetConfig, widthPx: Int, heightPx: Int): Bitmap {
+        val density = context.resources.displayMetrics.density
+        val w = widthPx.coerceIn(1, 1400)
+        val h = heightPx.coerceIn(1, 1400)
+        val bitmap = Bitmap.createBitmap(w, h, Bitmap.Config.ARGB_8888)
+        val canvas = Canvas(bitmap)
+        val radius = min(cfg.cornerRadiusDp * density, min(w, h) / 2f)
+        val clip = Path().apply {
+            addRoundRect(0f, 0f, w.toFloat(), h.toFloat(), radius, radius, Path.Direction.CW)
+        }
+
+        canvas.save()
+        canvas.clipPath(clip)
+
+        // Fondo: foto o color
+        val photo = loadPhoto(context, cfg.imageFile, w, h)
+        if (photo != null) {
+            drawCover(canvas, photo, w, h)
+            val dim = (cfg.imageDim * 255).toInt().coerceIn(0, 255)
+            if (dim > 0) {
+                canvas.drawColor(Color.argb(dim, 0, 0, 0))
+            }
+        } else {
+            canvas.drawColor(cfg.bgColor)
+            if (cfg.gradientOverlay) {
+                val dark = darken(cfg.bgColor, 0.55f)
+                canvas.drawRect(
+                    0f, 0f, w.toFloat(), h.toFloat(),
+                    Paint(Paint.ANTI_ALIAS_FLAG).apply {
+                        shader = LinearGradient(
+                            0f, 0f, w.toFloat(), h.toFloat(),
+                            cfg.bgColor, dark, Shader.TileMode.CLAMP
+                        )
+                    }
+                )
+            }
+        }
+
+        if (cfg.gradientOverlay && photo != null) {
+            canvas.drawRect(
+                0f, 0f, w.toFloat(), h.toFloat(),
+                Paint(Paint.ANTI_ALIAS_FLAG).apply {
+                    shader = LinearGradient(
+                        0f, h * 0.25f, 0f, h.toFloat(),
+                        Color.TRANSPARENT, Color.argb(205, 0, 0, 0), Shader.TileMode.CLAMP
+                    )
+                }
+            )
+        }
+
+        // Contenido
+        val shortSide = min(w, h)
+        val scale = (shortSide / (180f * density)).coerceIn(0.52f, 1.3f)
+        val pad = (14f * density * scale).coerceIn(8f, shortSide * 0.1f)
+        val tiny = shortSide < 130f * density
+
+        val align = when (cfg.alignment) {
+            1 -> Layout.Alignment.ALIGN_CENTER
+            2 -> Layout.Alignment.ALIGN_OPPOSITE
+            else -> Layout.Alignment.ALIGN_NORMAL
+        }
+
+        val clockPaint = TextPaint(Paint.ANTI_ALIAS_FLAG).apply {
+            color = cfg.textColor
+            typeface = Typeface.DEFAULT_BOLD
+            textSize = 19f * density * scale
+            setShadowLayer(4f * density, 0f, 1f * density, Color.argb(120, 0, 0, 0))
+        }
+        val datePaint = TextPaint(Paint.ANTI_ALIAS_FLAG).apply {
+            color = cfg.textColor
+            alpha = 210
+            textSize = 10.5f * density * scale
+            setShadowLayer(3f * density, 0f, 1f * density, Color.argb(120, 0, 0, 0))
+        }
+        val badgePaint = TextPaint(Paint.ANTI_ALIAS_FLAG).apply {
+            color = Color.WHITE
+            typeface = Typeface.DEFAULT_BOLD
+            textSize = 11f * density * scale
+        }
+        val titlePaint = TextPaint(Paint.ANTI_ALIAS_FLAG).apply {
+            color = cfg.textColor
+            typeface = Typeface.DEFAULT_BOLD
+            textSize = (cfg.fontSizeSp * density * scale).coerceIn(11f * density, h * 0.42f)
+            setShadowLayer(6f * density, 0f, 2f * density, Color.argb(150, 0, 0, 0))
+        }
+        val subtitlePaint = TextPaint(Paint.ANTI_ALIAS_FLAG).apply {
+            color = cfg.textColor
+            alpha = 225
+            textSize = 12.5f * density * scale
+            setShadowLayer(4f * density, 0f, 1f * density, Color.argb(130, 0, 0, 0))
+        }
+
+        val now = Date()
+        val timeText = SimpleDateFormat("HH:mm", Locale.getDefault()).format(now)
+        val dateText = SimpleDateFormat("EEE d MMM", Locale.getDefault()).format(now)
+            .replaceFirstChar { it.uppercaseChar() }
+
+        var topY = pad
+        if (!tiny) {
+            // Insignia
+            val badge = cfg.badge.trim()
+            if (badge.isNotEmpty()) {
+                val bw = badgePaint.measureText(badge) + 16f * density * scale
+                val bh = 20f * density * scale
+                val bx = when (cfg.alignment) {
+                    1 -> (w - bw) / 2f
+                    2 -> w - pad - bw
+                    else -> pad
+                }
+                canvas.drawRoundRect(
+                    RectF(bx, topY, bx + bw, topY + bh), bh / 2f, bh / 2f,
+                    Paint(Paint.ANTI_ALIAS_FLAG).apply { color = cfg.accentColor }
+                )
+                canvas.drawText(
+                    badge,
+                    bx + bw / 2f - badgePaint.measureText(badge) / 2f,
+                    topY + bh / 2f + badgePaint.textSize * 0.35f,
+                    badgePaint
+                )
+            }
+
+            // Reloj
+            if (cfg.showClock) {
+                val clockX = if (cfg.alignment == 2 && badge.isNotEmpty()) pad else w - pad
+                val clockAlign = if (cfg.alignment == 2 && badge.isNotEmpty())
+                    Layout.Alignment.ALIGN_NORMAL else Layout.Alignment.ALIGN_OPPOSITE
+                val clockLayout = staticLayout(timeText, clockPaint, w - 2 * pad, clockAlign)
+                val clockW = clockLayout.width.toFloat()
+                val cx = when (clockAlign) {
+                    Layout.Alignment.ALIGN_OPPOSITE -> clockX - clockW
+                    Layout.Alignment.ALIGN_CENTER -> (w - clockW) / 2f
+                    else -> clockX
+                }
+                canvas.save()
+                canvas.translate(cx, topY - 2f * density * scale)
+                clockLayout.draw(canvas)
+                canvas.restore()
+
+                if (cfg.showDate) {
+                    val dateLayout = staticLayout(dateText, datePaint, w - 2 * pad, clockAlign)
+                    val dx = when (clockAlign) {
+                        Layout.Alignment.ALIGN_OPPOSITE -> clockX - dateLayout.width
+                        Layout.Alignment.ALIGN_CENTER -> (w - dateLayout.width) / 2f
+                        else -> clockX
+                    }
+                    canvas.save()
+                    canvas.translate(dx, topY + clockLayout.height - 2f * density * scale)
+                    dateLayout.draw(canvas)
+                    canvas.restore()
+                }
+            }
+            topY += 46f * density * scale
+        } else if (cfg.showClock) {
+            val clockLayout = staticLayout(timeText, clockPaint, w - 2 * pad, align)
+            canvas.save()
+            canvas.translate(pad, topY)
+            clockLayout.draw(canvas)
+            canvas.restore()
+            topY += clockLayout.height + 4f * density
+        }
+
+        // Título y subtítulo abajo
+        val availableBottom = (h - topY - pad).coerceAtLeast(12f)
+        val titleMaxLines = if (tiny) 2 else 3
+        val titleLayout = staticLayout(
+            cfg.title.ifBlank { "Mi Widget" }, titlePaint, w - 2 * pad, align, titleMaxLines
+        )
+        val titleY = h - pad - titleLayout.height - (
+            if (!tiny && cfg.subtitle.isNotBlank()) 20f * density * scale else 0f
+        ).coerceAtMost(availableBottom * 0.35f)
+
+        canvas.save()
+        canvas.translate(pad, maxOf(topY, titleY))
+        titleLayout.draw(canvas)
+        canvas.restore()
+
+        if (!tiny && cfg.subtitle.isNotBlank()) {
+            val subLayout = staticLayout(
+                cfg.subtitle, subtitlePaint, w - 2 * pad, align, 2
+            )
+            val subY = (maxOf(topY, titleY) + titleLayout.height + 4f * density * scale)
+                .coerceAtMost(h - pad - subLayout.height)
+            canvas.save()
+            canvas.translate(pad, subY)
+            subLayout.draw(canvas)
+            canvas.restore()
+        }
+
+        canvas.restore()
+
+        // Borde
+        if (cfg.borderWidthDp > 0f) {
+            val stroke = (cfg.borderWidthDp * density).coerceAtMost(radius.coerceAtLeast(1f))
+            canvas.drawRoundRect(
+                RectF(stroke / 2f, stroke / 2f, w - stroke / 2f, h - stroke / 2f),
+                (radius - stroke / 2f).coerceAtLeast(0f),
+                (radius - stroke / 2f).coerceAtLeast(0f),
+                Paint(Paint.ANTI_ALIAS_FLAG).apply {
+                    color = cfg.borderColor
+                    style = Paint.Style.STROKE
+                    strokeWidth = stroke
+                }
+            )
+        }
+
+        return bitmap
+    }
+
+    private fun staticLayout(
+        text: String,
+        paint: TextPaint,
+        width: Int,
+        alignment: Layout.Alignment,
+        maxLines: Int = 2
+    ): StaticLayout {
+        val w = width.coerceAtLeast(10)
+        return if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.M) {
+            StaticLayout.Builder.obtain(text, 0, text.length, paint, w)
+                .setAlignment(alignment)
+                .setLineSpacing(0f, 1.05f)
+                .setIncludePad(false)
+                .setMaxLines(maxLines)
+                .setEllipsize(android.text.TextUtils.TruncateAt.END)
+                .build()
+        } else {
+            @Suppress("DEPRECATION")
+            StaticLayout(
+                text, paint, w, alignment, 1.05f, 0f, false,
+                android.text.TextUtils.TruncateAt.END, maxLines
+            )
+        }
+    }
+
+    private fun loadPhoto(context: Context, fileName: String?, w: Int, h: Int): Bitmap? {
+        if (fileName == null) return null
+        val file = WidgetStore.imageFile(context, fileName)
+        if (!file.exists()) return null
+        return try {
+            val bounds = BitmapFactory.Options().apply { inJustDecodeBounds = true }
+            BitmapFactory.decodeFile(file.absolutePath, bounds)
+            val ratio = maxOf(
+                bounds.outWidth / w.toFloat().coerceAtLeast(1f),
+                bounds.outHeight / h.toFloat().coerceAtLeast(1f)
+            )
+            val sample = maxOf(1, (ratio / 2f).toInt())
+            val opts = BitmapFactory.Options().apply { inSampleSize = sample }
+            BitmapFactory.decodeFile(file.absolutePath, opts)
+        } catch (_: Exception) {
+            null
+        }
+    }
+
+    private fun drawCover(canvas: Canvas, src: Bitmap, w: Int, h: Int) {
+        val scale = maxOf(w / src.width.toFloat(), h / src.height.toFloat())
+        val dw = src.width * scale
+        val dh = src.height * scale
+        val dx = (w - dw) / 2f
+        val dy = (h - dh) / 2f
+        val srcRect = Rect(0, 0, src.width, src.height)
+        val dstRect = RectF(dx, dy, dx + dw, dy + dh)
+        canvas.drawBitmap(src, srcRect, dstRect, null)
+    }
+
+    private fun darken(color: Int, factor: Float): Int {
+        val r = (Color.red(color) * (1 - factor)).toInt()
+        val g = (Color.green(color) * (1 - factor)).toInt()
+        val b = (Color.blue(color) * (1 - factor)).toInt()
+        return Color.rgb(r, g, b)
+    }
+}
