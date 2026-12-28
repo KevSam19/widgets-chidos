@@ -12,7 +12,6 @@ import android.graphics.Rect
 import android.graphics.RectF
 import android.graphics.Shader
 import android.graphics.Typeface
-import android.os.Build
 import android.text.Layout
 import android.text.StaticLayout
 import android.text.TextPaint
@@ -240,21 +239,13 @@ object WidgetRenderer {
         maxLines: Int = 2
     ): StaticLayout {
         val w = width.coerceAtLeast(10)
-        return if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.M) {
-            StaticLayout.Builder.obtain(text, 0, text.length, paint, w)
-                .setAlignment(alignment)
-                .setLineSpacing(0f, 1.05f)
-                .setIncludePad(false)
-                .setMaxLines(maxLines)
-                .setEllipsize(android.text.TextUtils.TruncateAt.END)
-                .build()
-        } else {
-            @Suppress("DEPRECATION")
-            StaticLayout(
-                text, paint, w, alignment, 1.05f, 0f, false,
-                android.text.TextUtils.TruncateAt.END, w, maxLines
-            )
-        }
+        return StaticLayout.Builder.obtain(text, 0, text.length, paint, w)
+            .setAlignment(alignment)
+            .setLineSpacing(0f, 1.05f)
+            .setIncludePad(false)
+            .setMaxLines(maxLines)
+            .setEllipsize(android.text.TextUtils.TruncateAt.END)
+            .build()
     }
 
     private fun loadPhoto(context: Context, fileName: String?, w: Int, h: Int): Bitmap? {
